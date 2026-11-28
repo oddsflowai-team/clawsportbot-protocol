@@ -1,0 +1,31 @@
+{
+  "slug": "cagliari-vs-ac-milan-1550208",
+  "fixtureId": 1550208,
+  "kickoff": "2026-11-30T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 490,
+    "en": "Cagliari"
+  },
+  "away": {
+    "id": 489,
+    "en": "AC Milan"
+  },
+  "observedAt": "2026-11-20T00:13:32.619Z",
+  "probs": {
+    "home": 0.1971,
+    "draw": 0.2441,
+    "away": 0.5588
+  },
+  "goalsAvg": {
+    "home": 0.96,
+    "away": 1.77
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-28T22:10:06.716Z",
+  "updatedAt": "2026-11-28T22:10:06.716Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "lecce-vs-atalanta-1550212",
+  "fixtureId": 1550212,
+  "kickoff": "2026-11-30T17:30:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 867,
+    "en": "Lecce"
+  },
+  "away": {
+    "id": 499,
+    "en": "Atalanta"
+  },
+  "observedAt": "2026-11-20T00:10:38.825Z",
+  "probs": {
+    "home": 0.2817,
+    "draw": 0.2223,
+    "away": 0.496
+  },
+  "goalsAvg": {
+    "home": 1.513,
+    "away": 2.044
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-28T22:10:06.716Z",
+  "updatedAt": "2026-11-28T22:10:06.716Z"
+}

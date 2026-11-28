@@ -1,0 +1,31 @@
+{
+  "slug": "espanyol-vs-getafe-1570467",
+  "fixtureId": 1570467,
+  "kickoff": "2026-11-30T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 540,
+    "en": "Espanyol"
+  },
+  "away": {
+    "id": 546,
+    "en": "Getafe"
+  },
+  "observedAt": "2026-11-20T00:15:33.746Z",
+  "probs": {
+    "home": 0.4427,
+    "draw": 0.2619,
+    "away": 0.2954
+  },
+  "goalsAvg": {
+    "home": 1.553,
+    "away": 1.227
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-28T22:10:06.716Z",
+  "updatedAt": "2026-11-28T22:10:06.716Z"
+}
