@@ -1,0 +1,31 @@
+{
+  "slug": "coventry-city-vs-ipswich-town-1557491",
+  "fixtureId": 1557491,
+  "kickoff": "2026-12-01T20:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 1346,
+    "en": "Coventry City"
+  },
+  "away": {
+    "id": 57,
+    "en": "Ipswich Town"
+  },
+  "observedAt": "2026-11-22T04:12:35.273Z",
+  "probs": {
+    "home": 0.422,
+    "draw": 0.2243,
+    "away": 0.3537
+  },
+  "goalsAvg": {
+    "home": 1.928,
+    "away": 1.757
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-29T22:10:02.153Z",
+  "updatedAt": "2026-11-29T22:10:02.153Z"
+}
