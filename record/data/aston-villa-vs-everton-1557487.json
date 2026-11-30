@@ -1,0 +1,31 @@
+{
+  "slug": "aston-villa-vs-everton-1557487",
+  "fixtureId": 1557487,
+  "kickoff": "2026-12-02T20:15:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 66,
+    "en": "Aston Villa"
+  },
+  "away": {
+    "id": 45,
+    "en": "Everton"
+  },
+  "observedAt": "2026-11-22T04:17:51.861Z",
+  "probs": {
+    "home": 0.47224722472247227,
+    "draw": 0.24112411241124113,
+    "away": 0.28662866286628663
+  },
+  "goalsAvg": {
+    "home": 1.791,
+    "away": 1.357
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-30T22:10:01.922Z",
+  "updatedAt": "2026-11-30T22:10:01.922Z"
+}

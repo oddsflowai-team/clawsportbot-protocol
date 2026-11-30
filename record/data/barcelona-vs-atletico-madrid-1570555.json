@@ -1,0 +1,31 @@
+{
+  "slug": "barcelona-vs-atletico-madrid-1570555",
+  "fixtureId": 1570555,
+  "kickoff": "2026-12-02T20:30:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 529,
+    "en": "Barcelona"
+  },
+  "away": {
+    "id": 530,
+    "en": "Atletico Madrid"
+  },
+  "observedAt": "2026-11-23T03:46:46.100Z",
+  "probs": {
+    "home": 0.6716328367163283,
+    "draw": 0.16018398160183983,
+    "away": 0.1681831816818318
+  },
+  "goalsAvg": {
+    "home": 3.021,
+    "away": 1.543
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-30T22:10:01.922Z",
+  "updatedAt": "2026-11-30T22:10:01.922Z"
+}

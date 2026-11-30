@@ -1,0 +1,31 @@
+{
+  "slug": "liverpool-vs-sunderland-1557493",
+  "fixtureId": 1557493,
+  "kickoff": "2026-12-02T19:30:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 40,
+    "en": "Liverpool"
+  },
+  "away": {
+    "id": 746,
+    "en": "Sunderland"
+  },
+  "observedAt": "2026-11-22T04:15:27.694Z",
+  "probs": {
+    "home": 0.6609339066093392,
+    "draw": 0.1857814218578142,
+    "away": 0.15328467153284672
+  },
+  "goalsAvg": {
+    "home": 2.445,
+    "away": 1.119
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-30T22:10:01.922Z",
+  "updatedAt": "2026-11-30T22:10:01.922Z"
+}

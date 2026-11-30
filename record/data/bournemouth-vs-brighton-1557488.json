@@ -1,0 +1,31 @@
+{
+  "slug": "bournemouth-vs-brighton-1557488",
+  "fixtureId": 1557488,
+  "kickoff": "2026-12-02T20:15:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 35,
+    "en": "Bournemouth"
+  },
+  "away": {
+    "id": 51,
+    "en": "Brighton"
+  },
+  "observedAt": "2026-11-22T04:18:13.979Z",
+  "probs": {
+    "home": 0.4077,
+    "draw": 0.2508,
+    "away": 0.3415
+  },
+  "goalsAvg": {
+    "home": 1.603,
+    "away": 1.451
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-30T22:10:01.922Z",
+  "updatedAt": "2026-11-30T22:10:01.922Z"
+}

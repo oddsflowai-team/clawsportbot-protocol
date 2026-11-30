@@ -1,0 +1,31 @@
+{
+  "slug": "brentford-vs-arsenal-1557489",
+  "fixtureId": 1557489,
+  "kickoff": "2026-12-02T20:15:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 55,
+    "en": "Brentford"
+  },
+  "away": {
+    "id": 42,
+    "en": "Arsenal"
+  },
+  "observedAt": "2026-11-23T00:00:31.380Z",
+  "probs": {
+    "home": 0.2398,
+    "draw": 0.2364,
+    "away": 0.5238
+  },
+  "goalsAvg": {
+    "home": 1.205,
+    "away": 1.869
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-11-30T22:10:01.922Z",
+  "updatedAt": "2026-11-30T22:10:01.922Z"
+}
