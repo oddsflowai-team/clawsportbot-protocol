@@ -1,0 +1,31 @@
+{
+  "slug": "tottenham-hotspur-vs-fulham-1557496",
+  "fixtureId": 1557496,
+  "kickoff": "2026-12-03T20:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 47,
+    "en": "Tottenham Hotspur"
+  },
+  "away": {
+    "id": 36,
+    "en": "Fulham"
+  },
+  "observedAt": "2026-11-23T01:03:54.659Z",
+  "probs": {
+    "home": 0.5213,
+    "draw": 0.2333,
+    "away": 0.2454
+  },
+  "goalsAvg": {
+    "home": 1.906,
+    "away": 1.254
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-01T22:10:01.484Z",
+  "updatedAt": "2026-12-01T22:10:01.484Z"
+}
