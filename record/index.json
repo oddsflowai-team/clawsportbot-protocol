@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T10:10:56.900Z",
-  "match_records": 607,
+  "generated_at": "2026-12-02T22:10:51.519Z",
+  "match_records": 611,
   "ledger_records": 10,
   "kickoff_range": {
     "first": "2026-09-09T16:45:00.000Z",
-    "last": "2026-12-03T20:00:00.000Z"
+    "last": "2026-12-04T20:00:00.000Z"
   },
   "files": {
-    "data_json": 617,
-    "predictions_csv_rows": 607,
+    "data_json": 621,
+    "predictions_csv_rows": 611,
     "ledgers_csv_rows": 10
   }
 }

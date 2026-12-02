@@ -1,0 +1,31 @@
+{
+  "slug": "bayern-munich-vs-paderborn-07-1575239",
+  "fixtureId": 1575239,
+  "kickoff": "2026-12-04T19:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 157,
+    "en": "Bayern Munich"
+  },
+  "away": {
+    "id": 185,
+    "en": "Paderborn 07"
+  },
+  "observedAt": "2026-11-24T00:29:46.147Z",
+  "probs": {
+    "home": 0.9172917291729173,
+    "draw": 0.059005900590059,
+    "away": 0.0237023702370237
+  },
+  "goalsAvg": {
+    "home": 4.032,
+    "away": 0.676
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-02T22:10:07.221Z",
+  "updatedAt": "2026-12-02T22:10:07.221Z"
+}
