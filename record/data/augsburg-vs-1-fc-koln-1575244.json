@@ -1,0 +1,31 @@
+{
+  "slug": "augsburg-vs-1-fc-koln-1575244",
+  "fixtureId": 1575244,
+  "kickoff": "2026-12-05T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 170,
+    "en": "Augsburg"
+  },
+  "away": {
+    "id": 192,
+    "en": "1. FC Köln"
+  },
+  "observedAt": "2026-11-25T00:27:11.316Z",
+  "probs": {
+    "home": 0.4392,
+    "draw": 0.2243,
+    "away": 0.3365
+  },
+  "goalsAvg": {
+    "home": 1.958,
+    "away": 1.702
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-03T22:10:07.146Z",
+  "updatedAt": "2026-12-03T22:10:07.146Z"
+}

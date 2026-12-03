@@ -1,0 +1,31 @@
+{
+  "slug": "rb-leipzig-vs-mainz-05-1575240",
+  "fixtureId": 1575240,
+  "kickoff": "2026-12-05T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 173,
+    "en": "RB Leipzig"
+  },
+  "away": {
+    "id": 164,
+    "en": "Mainz 05"
+  },
+  "observedAt": "2026-11-25T00:24:41.974Z",
+  "probs": {
+    "home": 0.6093,
+    "draw": 0.1956,
+    "away": 0.1951
+  },
+  "goalsAvg": {
+    "home": 2.402,
+    "away": 1.322
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-03T22:10:07.146Z",
+  "updatedAt": "2026-12-03T22:10:07.146Z"
+}

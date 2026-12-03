@@ -1,0 +1,31 @@
+{
+  "slug": "bayer-leverkusen-vs-borussia-monchengladbach-1575241",
+  "fixtureId": 1575241,
+  "kickoff": "2026-12-05T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 168,
+    "en": "Bayer Leverkusen"
+  },
+  "away": {
+    "id": 163,
+    "en": "Borussia Mönchengladbach"
+  },
+  "observedAt": "2026-11-25T00:22:11.371Z",
+  "probs": {
+    "home": 0.7365,
+    "draw": 0.1486,
+    "away": 0.1149
+  },
+  "goalsAvg": {
+    "home": 2.946,
+    "away": 1.146
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-03T22:10:07.146Z",
+  "updatedAt": "2026-12-03T22:10:07.146Z"
+}

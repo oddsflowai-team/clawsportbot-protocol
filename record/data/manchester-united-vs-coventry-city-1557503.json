@@ -1,0 +1,31 @@
+{
+  "slug": "manchester-united-vs-coventry-city-1557503",
+  "fixtureId": 1557503,
+  "kickoff": "2026-12-05T15:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 33,
+    "en": "Manchester United"
+  },
+  "away": {
+    "id": 1346,
+    "en": "Coventry City"
+  },
+  "observedAt": "2026-11-29T22:59:29.099Z",
+  "probs": {
+    "home": 0.6344,
+    "draw": 0.1927,
+    "away": 0.1729
+  },
+  "goalsAvg": {
+    "home": 2.396,
+    "away": 1.2
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-03T22:10:07.146Z",
+  "updatedAt": "2026-12-03T22:10:07.146Z"
+}

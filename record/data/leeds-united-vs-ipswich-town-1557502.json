@@ -1,0 +1,31 @@
+{
+  "slug": "leeds-united-vs-ipswich-town-1557502",
+  "fixtureId": 1557502,
+  "kickoff": "2026-12-05T15:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 63,
+    "en": "Leeds United"
+  },
+  "away": {
+    "id": 57,
+    "en": "Ipswich Town"
+  },
+  "observedAt": "2026-11-29T23:01:47.611Z",
+  "probs": {
+    "home": 0.6146,
+    "draw": 0.2128,
+    "away": 0.1726
+  },
+  "goalsAvg": {
+    "home": 2.102,
+    "away": 1.032
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-03T22:10:07.146Z",
+  "updatedAt": "2026-12-03T22:10:07.146Z"
+}

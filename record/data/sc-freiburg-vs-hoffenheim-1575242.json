@@ -1,0 +1,31 @@
+{
+  "slug": "sc-freiburg-vs-hoffenheim-1575242",
+  "fixtureId": 1575242,
+  "kickoff": "2026-12-05T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 160,
+    "en": "SC Freiburg"
+  },
+  "away": {
+    "id": 167,
+    "en": "Hoffenheim"
+  },
+  "observedAt": "2026-11-25T00:27:10.114Z",
+  "probs": {
+    "home": 0.4573,
+    "draw": 0.2181,
+    "away": 0.3246
+  },
+  "goalsAvg": {
+    "home": 2.07,
+    "away": 1.732
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-03T22:10:07.146Z",
+  "updatedAt": "2026-12-03T22:10:07.146Z"
+}
