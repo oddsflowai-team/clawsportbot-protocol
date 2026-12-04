@@ -1,0 +1,31 @@
+{
+  "slug": "lens-vs-le-havre-1552837",
+  "fixtureId": 1552837,
+  "kickoff": "2026-12-05T19:45:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 116,
+    "en": "Lens"
+  },
+  "away": {
+    "id": 111,
+    "en": "Le Havre"
+  },
+  "observedAt": "2026-11-25T01:12:49.364Z",
+  "probs": {
+    "home": 0.6467353264673533,
+    "draw": 0.1870812918708129,
+    "away": 0.1661833816618338
+  },
+  "goalsAvg": {
+    "home": 2.468,
+    "away": 1.204
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

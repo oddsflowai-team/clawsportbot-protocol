@@ -1,0 +1,31 @@
+{
+  "slug": "nottingham-forest-vs-brighton-1557505",
+  "fixtureId": 1557505,
+  "kickoff": "2026-12-05T17:30:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 65,
+    "en": "Nottingham Forest"
+  },
+  "away": {
+    "id": 51,
+    "en": "Brighton"
+  },
+  "observedAt": "2026-11-29T23:02:15.945Z",
+  "probs": {
+    "home": 0.34623462346234624,
+    "draw": 0.253025302530253,
+    "away": 0.40074007400740075
+  },
+  "goalsAvg": {
+    "home": 1.444,
+    "away": 1.569
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

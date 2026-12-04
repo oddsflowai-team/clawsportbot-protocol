@@ -1,0 +1,31 @@
+{
+  "slug": "napoli-vs-lecce-1550225",
+  "fixtureId": 1550225,
+  "kickoff": "2026-12-05T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 492,
+    "en": "Napoli"
+  },
+  "away": {
+    "id": 867,
+    "en": "Lecce"
+  },
+  "observedAt": "2026-11-25T01:18:16.949Z",
+  "probs": {
+    "home": 0.6919,
+    "draw": 0.1762,
+    "away": 0.1319
+  },
+  "goalsAvg": {
+    "home": 2.516,
+    "away": 1.034
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

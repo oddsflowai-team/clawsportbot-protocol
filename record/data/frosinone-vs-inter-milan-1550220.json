@@ -1,0 +1,31 @@
+{
+  "slug": "frosinone-vs-inter-milan-1550220",
+  "fixtureId": 1550220,
+  "kickoff": "2026-12-05T17:00:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 512,
+    "en": "Frosinone"
+  },
+  "away": {
+    "id": 505,
+    "en": "Inter Milan"
+  },
+  "observedAt": "2026-11-25T01:04:34.154Z",
+  "probs": {
+    "home": 0.1798,
+    "draw": 0.1642,
+    "away": 0.656
+  },
+  "goalsAvg": {
+    "home": 1.591,
+    "away": 2.979
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

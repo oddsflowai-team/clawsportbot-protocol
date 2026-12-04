@@ -1,0 +1,31 @@
+{
+  "slug": "monaco-vs-angers-1552840",
+  "fixtureId": 1552840,
+  "kickoff": "2026-12-05T19:45:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 91,
+    "en": "Monaco"
+  },
+  "away": {
+    "id": 77,
+    "en": "Angers"
+  },
+  "observedAt": "2026-11-25T01:17:32.174Z",
+  "probs": {
+    "home": 0.7229,
+    "draw": 0.1596,
+    "away": 0.1175
+  },
+  "goalsAvg": {
+    "home": 2.734,
+    "away": 1.056
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

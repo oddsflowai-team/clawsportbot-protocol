@@ -1,0 +1,31 @@
+{
+  "slug": "villarreal-vs-real-sociedad-1570482",
+  "fixtureId": 1570482,
+  "kickoff": "2026-12-05T17:30:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 533,
+    "en": "Villarreal"
+  },
+  "away": {
+    "id": 548,
+    "en": "Real Sociedad"
+  },
+  "observedAt": "2026-11-25T01:05:08.903Z",
+  "probs": {
+    "home": 0.5551,
+    "draw": 0.2058,
+    "away": 0.2391
+  },
+  "goalsAvg": {
+    "home": 2.296,
+    "away": 1.481
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

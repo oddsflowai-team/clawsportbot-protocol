@@ -1,0 +1,31 @@
+{
+  "slug": "rayo-vallecano-vs-levante-1570480",
+  "fixtureId": 1570480,
+  "kickoff": "2026-12-05T15:15:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 728,
+    "en": "Rayo Vallecano"
+  },
+  "away": {
+    "id": 539,
+    "en": "Levante"
+  },
+  "observedAt": "2026-11-25T00:59:00.248Z",
+  "probs": {
+    "home": 0.53,
+    "draw": 0.2322,
+    "away": 0.2378
+  },
+  "goalsAvg": {
+    "home": 1.919,
+    "away": 1.228
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

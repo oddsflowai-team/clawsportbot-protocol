@@ -605,7 +605,7 @@ bournemouth-vs-brighton-1557488,Premier League,2026-12-02T20:15:00.000Z,Bournemo
 brentford-vs-arsenal-1557489,Premier League,2026-12-02T20:15:00.000Z,Brentford,Arsenal,0.2398,0.2364,0.5238,2026-11-30T22:10:01.922Z,settled,1,1,miss,2026-12-03T10:10:06.256Z
 newcastle-united-vs-manchester-united-1557495,Premier League,2026-12-02T20:15:00.000Z,Newcastle United,Manchester United,0.3758,0.2278,0.3964,2026-11-30T22:10:01.922Z,settled,2,1,miss,2026-12-03T10:10:06.256Z
 barcelona-vs-atletico-madrid-1570555,La Liga,2026-12-02T20:30:00.000Z,Barcelona,Atletico Madrid,0.6716328367163283,0.16018398160183983,0.1681831816818318,2026-11-30T22:10:01.922Z,settled,2,1,hit,2026-12-03T10:10:06.256Z
-tottenham-hotspur-vs-fulham-1557496,Premier League,2026-12-03T20:00:00.000Z,Tottenham Hotspur,Fulham,0.5213,0.2333,0.2454,2026-12-01T22:10:01.484Z,upcoming,,,,
+tottenham-hotspur-vs-fulham-1557496,Premier League,2026-12-03T20:00:00.000Z,Tottenham Hotspur,Fulham,0.5213,0.2333,0.2454,2026-12-01T22:10:01.484Z,settled,1,1,miss,2026-12-04T10:10:06.498Z
 bayern-munich-vs-paderborn-07-1575239,Bundesliga,2026-12-04T19:30:00.000Z,Bayern Munich,Paderborn 07,0.9172917291729173,0.059005900590059,0.0237023702370237,2026-12-02T22:10:07.221Z,upcoming,,,,
 bologna-vs-as-roma-1550218,Serie A,2026-12-04T19:45:00.000Z,Bologna,AS Roma,0.2506,0.2372,0.5122,2026-12-02T22:10:07.221Z,upcoming,,,,
 toulouse-vs-paris-saint-germain-1552844,Ligue 1,2026-12-04T19:45:00.000Z,Toulouse,Paris Saint-Germain,0.17961796179617961,0.19171917191719173,0.6286628662866287,2026-12-02T22:10:07.221Z,upcoming,,,,
@@ -622,3 +622,15 @@ aston-villa-vs-crystal-palace-1557497,Premier League,2026-12-05T15:00:00.000Z,As
 bournemouth-vs-hull-city-1557498,Premier League,2026-12-05T15:00:00.000Z,Bournemouth,Hull City,0.641,0.193,0.166,2026-12-03T22:10:07.146Z,upcoming,,,,
 leeds-united-vs-ipswich-town-1557502,Premier League,2026-12-05T15:00:00.000Z,Leeds United,Ipswich Town,0.6146,0.2128,0.1726,2026-12-03T22:10:07.146Z,upcoming,,,,
 manchester-united-vs-coventry-city-1557503,Premier League,2026-12-05T15:00:00.000Z,Manchester United,Coventry City,0.6344,0.1927,0.1729,2026-12-03T22:10:07.146Z,upcoming,,,,
+rayo-vallecano-vs-levante-1570480,La Liga,2026-12-05T15:15:00.000Z,Rayo Vallecano,Levante,0.53,0.2322,0.2378,2026-12-04T10:10:06.498Z,upcoming,,,,
+lille-vs-auxerre-1552838,Ligue 1,2026-12-05T16:15:00.000Z,Lille,Auxerre,0.6314368563143685,0.22167783221677834,0.1468853114688531,2026-12-04T10:10:06.498Z,upcoming,,,,
+frosinone-vs-inter-milan-1550220,Serie A,2026-12-05T17:00:00.000Z,Frosinone,Inter Milan,0.1798,0.1642,0.656,2026-12-04T10:10:06.498Z,upcoming,,,,
+eintracht-frankfurt-vs-werder-bremen-1575243,Bundesliga,2026-12-05T17:30:00.000Z,Eintracht Frankfurt,Werder Bremen,0.4561,0.2191,0.3248,2026-12-04T10:10:06.498Z,upcoming,,,,
+nottingham-forest-vs-brighton-1557505,Premier League,2026-12-05T17:30:00.000Z,Nottingham Forest,Brighton,0.34623462346234624,0.253025302530253,0.40074007400740075,2026-12-04T10:10:06.498Z,upcoming,,,,
+villarreal-vs-real-sociedad-1570482,La Liga,2026-12-05T17:30:00.000Z,Villarreal,Real Sociedad,0.5551,0.2058,0.2391,2026-12-04T10:10:06.498Z,upcoming,,,,
+lens-vs-le-havre-1552837,Ligue 1,2026-12-05T19:45:00.000Z,Lens,Le Havre,0.6467353264673533,0.1870812918708129,0.1661833816618338,2026-12-04T10:10:06.498Z,upcoming,,,,
+monaco-vs-angers-1552840,Ligue 1,2026-12-05T19:45:00.000Z,Monaco,Angers,0.7229,0.1596,0.1175,2026-12-04T10:10:06.498Z,upcoming,,,,
+napoli-vs-lecce-1550225,Serie A,2026-12-05T19:45:00.000Z,Napoli,Lecce,0.6919,0.1762,0.1319,2026-12-04T10:10:06.498Z,upcoming,,,,
+paris-fc-vs-le-mans-1552841,Ligue 1,2026-12-05T19:45:00.000Z,Paris FC,Le Mans,0.6548,0.1873,0.1579,2026-12-04T10:10:06.498Z,upcoming,,,,
+strasbourg-vs-lorient-1552843,Ligue 1,2026-12-05T19:45:00.000Z,Strasbourg,Lorient,0.4622,0.271,0.2668,2026-12-04T10:10:06.498Z,upcoming,,,,
+brentford-vs-manchester-city-1557499,Premier League,2026-12-05T20:00:00.000Z,Brentford,Manchester City,0.2916,0.2164,0.492,2026-12-04T10:10:06.498Z,upcoming,,,,

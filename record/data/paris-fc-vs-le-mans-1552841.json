@@ -1,0 +1,31 @@
+{
+  "slug": "paris-fc-vs-le-mans-1552841",
+  "fixtureId": 1552841,
+  "kickoff": "2026-12-05T19:45:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 114,
+    "en": "Paris FC"
+  },
+  "away": {
+    "id": 1298,
+    "en": "Le Mans"
+  },
+  "observedAt": "2026-11-25T01:15:36.138Z",
+  "probs": {
+    "home": 0.6548,
+    "draw": 0.1873,
+    "away": 0.1579
+  },
+  "goalsAvg": {
+    "home": 2.436,
+    "away": 1.14
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

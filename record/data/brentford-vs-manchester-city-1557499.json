@@ -1,0 +1,31 @@
+{
+  "slug": "brentford-vs-manchester-city-1557499",
+  "fixtureId": 1557499,
+  "kickoff": "2026-12-05T20:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 55,
+    "en": "Brentford"
+  },
+  "away": {
+    "id": 50,
+    "en": "Manchester City"
+  },
+  "observedAt": "2026-11-29T23:04:37.167Z",
+  "probs": {
+    "home": 0.2916,
+    "draw": 0.2164,
+    "away": 0.492
+  },
+  "goalsAvg": {
+    "home": 1.62,
+    "away": 2.129
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

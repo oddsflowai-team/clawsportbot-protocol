@@ -1,0 +1,31 @@
+{
+  "slug": "strasbourg-vs-lorient-1552843",
+  "fixtureId": 1552843,
+  "kickoff": "2026-12-05T19:45:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 95,
+    "en": "Strasbourg"
+  },
+  "away": {
+    "id": 97,
+    "en": "Lorient"
+  },
+  "observedAt": "2026-11-25T01:15:03.553Z",
+  "probs": {
+    "home": 0.4622,
+    "draw": 0.271,
+    "away": 0.2668
+  },
+  "goalsAvg": {
+    "home": 1.495,
+    "away": 1.076
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}

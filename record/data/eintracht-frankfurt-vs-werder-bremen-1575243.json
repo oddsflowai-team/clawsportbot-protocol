@@ -1,0 +1,31 @@
+{
+  "slug": "eintracht-frankfurt-vs-werder-bremen-1575243",
+  "fixtureId": 1575243,
+  "kickoff": "2026-12-05T17:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 169,
+    "en": "Eintracht Frankfurt"
+  },
+  "away": {
+    "id": 162,
+    "en": "Werder Bremen"
+  },
+  "observedAt": "2026-11-25T01:07:04.862Z",
+  "probs": {
+    "home": 0.4561,
+    "draw": 0.2191,
+    "away": 0.3248
+  },
+  "goalsAvg": {
+    "home": 2.054,
+    "away": 1.722
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T10:10:06.498Z",
+  "updatedAt": "2026-12-04T10:10:06.498Z"
+}
