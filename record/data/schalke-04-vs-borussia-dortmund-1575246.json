@@ -1,0 +1,31 @@
+{
+  "slug": "schalke-04-vs-borussia-dortmund-1575246",
+  "fixtureId": 1575246,
+  "kickoff": "2026-12-06T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 174,
+    "en": "Schalke 04"
+  },
+  "away": {
+    "id": 165,
+    "en": "Borussia Dortmund"
+  },
+  "observedAt": "2026-11-26T00:29:11.339Z",
+  "probs": {
+    "home": 0.2425,
+    "draw": 0.2145,
+    "away": 0.543
+  },
+  "goalsAvg": {
+    "home": 1.408,
+    "away": 2.162
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T22:10:07.363Z",
+  "updatedAt": "2026-12-04T22:10:07.363Z"
+}

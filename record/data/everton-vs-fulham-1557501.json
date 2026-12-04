@@ -1,0 +1,31 @@
+{
+  "slug": "everton-vs-fulham-1557501",
+  "fixtureId": 1557501,
+  "kickoff": "2026-12-06T14:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 45,
+    "en": "Everton"
+  },
+  "away": {
+    "id": 36,
+    "en": "Fulham"
+  },
+  "observedAt": "2026-11-29T23:04:55.924Z",
+  "probs": {
+    "home": 0.4005,
+    "draw": 0.2742,
+    "away": 0.3253
+  },
+  "goalsAvg": {
+    "home": 1.391,
+    "away": 1.229
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T22:10:07.363Z",
+  "updatedAt": "2026-12-04T22:10:07.363Z"
+}

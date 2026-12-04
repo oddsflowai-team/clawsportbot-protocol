@@ -1,0 +1,31 @@
+{
+  "slug": "barcelona-vs-celta-vigo-1570476",
+  "fixtureId": 1570476,
+  "kickoff": "2026-12-05T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 529,
+    "en": "Barcelona"
+  },
+  "away": {
+    "id": 538,
+    "en": "Celta Vigo"
+  },
+  "observedAt": "2026-11-25T01:20:04.290Z",
+  "probs": {
+    "home": 0.8742,
+    "draw": 0.0833,
+    "away": 0.0425
+  },
+  "goalsAvg": {
+    "home": 3.711,
+    "away": 0.839
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T22:10:07.363Z",
+  "updatedAt": "2026-12-04T22:10:07.363Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "lazio-vs-atalanta-1550223",
+  "fixtureId": 1550223,
+  "kickoff": "2026-12-06T14:00:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 487,
+    "en": "Lazio"
+  },
+  "away": {
+    "id": 499,
+    "en": "Atalanta"
+  },
+  "observedAt": "2026-11-26T00:23:52.452Z",
+  "probs": {
+    "home": 0.504,
+    "draw": 0.2148,
+    "away": 0.2812
+  },
+  "goalsAvg": {
+    "home": 2.159,
+    "away": 1.592
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T22:10:07.363Z",
+  "updatedAt": "2026-12-04T22:10:07.363Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "genoa-vs-torino-1550221",
+  "fixtureId": 1550221,
+  "kickoff": "2026-12-06T11:30:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 495,
+    "en": "Genoa"
+  },
+  "away": {
+    "id": 503,
+    "en": "Torino"
+  },
+  "observedAt": "2026-11-26T00:15:42.988Z",
+  "probs": {
+    "home": 0.4192,
+    "draw": 0.272,
+    "away": 0.3088
+  },
+  "goalsAvg": {
+    "home": 1.436,
+    "away": 1.199
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-04T22:10:07.363Z",
+  "updatedAt": "2026-12-04T22:10:07.363Z"
+}
