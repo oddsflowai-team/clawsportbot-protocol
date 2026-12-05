@@ -1,0 +1,31 @@
+{
+  "slug": "ac-milan-vs-parma-1550217",
+  "fixtureId": 1550217,
+  "kickoff": "2026-12-06T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 489,
+    "en": "AC Milan"
+  },
+  "away": {
+    "id": 523,
+    "en": "Parma"
+  },
+  "observedAt": "2026-11-26T00:46:00.963Z",
+  "probs": {
+    "home": 0.7607,
+    "draw": 0.1562,
+    "away": 0.0831
+  },
+  "goalsAvg": {
+    "home": 2.542,
+    "away": 0.739
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-05T22:10:02.226Z",
+  "updatedAt": "2026-12-05T22:10:02.226Z"
+}

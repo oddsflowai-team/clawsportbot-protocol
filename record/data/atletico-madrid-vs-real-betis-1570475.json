@@ -1,0 +1,31 @@
+{
+  "slug": "atletico-madrid-vs-real-betis-1570475",
+  "fixtureId": 1570475,
+  "kickoff": "2026-12-06T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 530,
+    "en": "Atletico Madrid"
+  },
+  "away": {
+    "id": 543,
+    "en": "Real Betis"
+  },
+  "observedAt": "2026-11-26T00:48:54.898Z",
+  "probs": {
+    "home": 0.5784,
+    "draw": 0.2023,
+    "away": 0.2193
+  },
+  "goalsAvg": {
+    "home": 2.333,
+    "away": 1.404
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-05T22:10:02.226Z",
+  "updatedAt": "2026-12-05T22:10:02.226Z"
+}

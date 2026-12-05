@@ -1,0 +1,31 @@
+{
+  "slug": "juventus-vs-udinese-1550222",
+  "fixtureId": 1550222,
+  "kickoff": "2026-12-06T17:00:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 496,
+    "en": "Juventus"
+  },
+  "away": {
+    "id": 494,
+    "en": "Udinese"
+  },
+  "observedAt": "2026-11-26T00:40:07.313Z",
+  "probs": {
+    "home": 0.6978697869786978,
+    "draw": 0.18711871187118712,
+    "away": 0.11501150115011502
+  },
+  "goalsAvg": {
+    "home": 2.269,
+    "away": 0.816
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-05T22:10:02.226Z",
+  "updatedAt": "2026-12-05T22:10:02.226Z"
+}

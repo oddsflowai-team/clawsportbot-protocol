@@ -1,0 +1,31 @@
+{
+  "slug": "fiorentina-vs-cagliari-1550219",
+  "fixtureId": 1550219,
+  "kickoff": "2026-12-07T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 502,
+    "en": "Fiorentina"
+  },
+  "away": {
+    "id": 490,
+    "en": "Cagliari"
+  },
+  "observedAt": "2026-11-27T00:10:30.511Z",
+  "probs": {
+    "home": 0.5828,
+    "draw": 0.2198,
+    "away": 0.1974
+  },
+  "goalsAvg": {
+    "home": 2.05,
+    "away": 1.122
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-05T22:10:02.226Z",
+  "updatedAt": "2026-12-05T22:10:02.226Z"
+}

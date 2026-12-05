@@ -1,0 +1,31 @@
+{
+  "slug": "sevilla-vs-malaga-1570481",
+  "fixtureId": 1570481,
+  "kickoff": "2026-12-07T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 536,
+    "en": "Sevilla"
+  },
+  "away": {
+    "id": 535,
+    "en": "Malaga"
+  },
+  "observedAt": "2026-11-27T00:10:36.223Z",
+  "probs": {
+    "home": 0.6511,
+    "draw": 0.2136,
+    "away": 0.1353
+  },
+  "goalsAvg": {
+    "home": 2.007,
+    "away": 0.8
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-05T22:10:02.226Z",
+  "updatedAt": "2026-12-05T22:10:02.226Z"
+}
