@@ -1,0 +1,31 @@
+{
+  "slug": "as-roma-vs-sporting-cp-1635615",
+  "fixtureId": 1635615,
+  "kickoff": "2026-12-08T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 497,
+    "en": "AS Roma"
+  },
+  "away": {
+    "id": 228,
+    "en": "Sporting CP"
+  },
+  "observedAt": "2026-11-28T00:16:58.580Z",
+  "probs": {
+    "home": 0.5953,
+    "draw": 0.2008,
+    "away": 0.2039
+  },
+  "goalsAvg": {
+    "home": 2.334,
+    "away": 1.326
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

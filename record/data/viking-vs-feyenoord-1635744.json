@@ -1,0 +1,31 @@
+{
+  "slug": "viking-vs-feyenoord-1635744",
+  "fixtureId": 1635744,
+  "kickoff": "2026-12-08T17:45:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 759,
+    "en": "Viking"
+  },
+  "away": {
+    "id": 209,
+    "en": "Feyenoord"
+  },
+  "observedAt": "2026-11-28T00:11:42.209Z",
+  "probs": {
+    "home": 0.36116388361163887,
+    "draw": 0.22747725227477253,
+    "away": 0.41135886411358863
+  },
+  "goalsAvg": {
+    "home": 1.742,
+    "away": 1.866
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

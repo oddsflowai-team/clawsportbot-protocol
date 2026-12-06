@@ -1,0 +1,31 @@
+{
+  "slug": "barcelona-vs-manchester-city-1635626",
+  "fixtureId": 1635626,
+  "kickoff": "2026-12-08T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 529,
+    "en": "Barcelona"
+  },
+  "away": {
+    "id": 50,
+    "en": "Manchester City"
+  },
+  "observedAt": "2026-11-28T00:19:10.181Z",
+  "probs": {
+    "home": 0.5416458354164583,
+    "draw": 0.1860813918608139,
+    "away": 0.2722727727227277
+  },
+  "goalsAvg": {
+    "home": 2.694,
+    "away": 1.934
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

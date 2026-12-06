@@ -1,0 +1,31 @@
+{
+  "slug": "villarreal-vs-sabah-fa-1635749",
+  "fixtureId": 1635749,
+  "kickoff": "2026-12-08T17:45:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 533,
+    "en": "Villarreal"
+  },
+  "away": {
+    "id": 13976,
+    "en": "Sabah FA"
+  },
+  "observedAt": "2026-11-28T00:11:42.063Z",
+  "probs": {
+    "home": 0.7849215078492151,
+    "draw": 0.12348765123487651,
+    "away": 0.09159084091590841
+  },
+  "goalsAvg": {
+    "home": 3.345,
+    "away": 1.17
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

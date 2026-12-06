@@ -1,0 +1,31 @@
+{
+  "slug": "manchester-united-vs-rb-leipzig-1635696",
+  "fixtureId": 1635696,
+  "kickoff": "2026-12-08T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 33,
+    "en": "Manchester United"
+  },
+  "away": {
+    "id": 173,
+    "en": "RB Leipzig"
+  },
+  "observedAt": "2026-11-28T00:14:15.420Z",
+  "probs": {
+    "home": 0.5106,
+    "draw": 0.2057,
+    "away": 0.2837
+  },
+  "goalsAvg": {
+    "home": 2.309,
+    "away": 1.713
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

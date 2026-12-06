@@ -24,8 +24,13 @@
     "home": 1.498,
     "away": 2.174
   },
-  "status": "upcoming",
+  "status": "settled",
   "type": "match",
   "generatedAt": "2026-12-04T22:10:07.363Z",
-  "updatedAt": "2026-12-04T22:10:07.363Z"
+  "updatedAt": "2026-12-06T22:10:07.153Z",
+  "result": {
+    "home": 5,
+    "away": 2,
+    "verdict": "miss"
+  }
 }

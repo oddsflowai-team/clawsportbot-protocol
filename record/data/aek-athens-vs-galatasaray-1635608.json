@@ -1,0 +1,31 @@
+{
+  "slug": "aek-athens-vs-galatasaray-1635608",
+  "fixtureId": 1635608,
+  "kickoff": "2026-12-08T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 575,
+    "en": "AEK Athens"
+  },
+  "away": {
+    "id": 645,
+    "en": "Galatasaray"
+  },
+  "observedAt": "2026-11-28T00:19:28.840Z",
+  "probs": {
+    "home": 0.4057,
+    "draw": 0.2217,
+    "away": 0.3726
+  },
+  "goalsAvg": {
+    "home": 1.93,
+    "away": 1.846
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

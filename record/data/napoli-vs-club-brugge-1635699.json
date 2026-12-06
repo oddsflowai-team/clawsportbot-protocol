@@ -1,0 +1,31 @@
+{
+  "slug": "napoli-vs-club-brugge-1635699",
+  "fixtureId": 1635699,
+  "kickoff": "2026-12-08T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 492,
+    "en": "Napoli"
+  },
+  "away": {
+    "id": 569,
+    "en": "Club Brugge"
+  },
+  "observedAt": "2026-11-28T00:16:29.602Z",
+  "probs": {
+    "home": 0.5393539353935394,
+    "draw": 0.20942094209420942,
+    "away": 0.2512251225122512
+  },
+  "goalsAvg": {
+    "home": 2.244,
+    "away": 1.506
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

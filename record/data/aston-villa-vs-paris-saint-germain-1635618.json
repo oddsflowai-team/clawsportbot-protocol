@@ -1,0 +1,31 @@
+{
+  "slug": "aston-villa-vs-paris-saint-germain-1635618",
+  "fixtureId": 1635618,
+  "kickoff": "2026-12-08T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 66,
+    "en": "Aston Villa"
+  },
+  "away": {
+    "id": 85,
+    "en": "Paris Saint-Germain"
+  },
+  "observedAt": "2026-11-28T00:14:12.379Z",
+  "probs": {
+    "home": 0.262,
+    "draw": 0.214,
+    "away": 0.524
+  },
+  "goalsAvg": {
+    "home": 1.511,
+    "away": 2.174
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}

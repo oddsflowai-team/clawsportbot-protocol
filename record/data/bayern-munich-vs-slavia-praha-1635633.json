@@ -1,0 +1,31 @@
+{
+  "slug": "bayern-munich-vs-slavia-praha-1635633",
+  "fixtureId": 1635633,
+  "kickoff": "2026-12-08T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 157,
+    "en": "Bayern Munich"
+  },
+  "away": {
+    "id": 560,
+    "en": "Slavia Praha"
+  },
+  "observedAt": "2026-11-28T00:21:45.372Z",
+  "probs": {
+    "home": 0.8189818981898189,
+    "draw": 0.1079107910791079,
+    "away": 0.0731073107310731
+  },
+  "goalsAvg": {
+    "home": 3.544,
+    "away": 1.101
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-06T22:10:07.153Z",
+  "updatedAt": "2026-12-06T22:10:07.153Z"
+}
