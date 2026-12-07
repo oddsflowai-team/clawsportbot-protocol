@@ -1,0 +1,31 @@
+{
+  "slug": "psv-eindhoven-vs-atletico-madrid-1635706",
+  "fixtureId": 1635706,
+  "kickoff": "2026-12-09T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 197,
+    "en": "PSV Eindhoven"
+  },
+  "away": {
+    "id": 530,
+    "en": "Atletico Madrid"
+  },
+  "observedAt": "2026-11-29T00:06:51.335Z",
+  "probs": {
+    "home": 0.2758,
+    "draw": 0.2189,
+    "away": 0.5053
+  },
+  "goalsAvg": {
+    "home": 1.523,
+    "away": 2.098
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "borussia-dortmund-vs-inter-milan-1635650",
+  "fixtureId": 1635650,
+  "kickoff": "2026-12-09T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 165,
+    "en": "Borussia Dortmund"
+  },
+  "away": {
+    "id": 505,
+    "en": "Inter Milan"
+  },
+  "observedAt": "2026-11-29T00:14:49.726Z",
+  "probs": {
+    "home": 0.3898,
+    "draw": 0.2246,
+    "away": 0.3856
+  },
+  "goalsAvg": {
+    "home": 1.854,
+    "away": 1.844
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

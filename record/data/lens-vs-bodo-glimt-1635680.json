@@ -1,0 +1,31 @@
+{
+  "slug": "lens-vs-bodo-glimt-1635680",
+  "fixtureId": 1635680,
+  "kickoff": "2026-12-09T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 116,
+    "en": "Lens"
+  },
+  "away": {
+    "id": 327,
+    "en": "Bodo/Glimt"
+  },
+  "observedAt": "2026-11-29T00:12:07.455Z",
+  "probs": {
+    "home": 0.4431,
+    "draw": 0.2277,
+    "away": 0.3292
+  },
+  "goalsAvg": {
+    "home": 1.919,
+    "away": 1.639
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "slovan-bratislava-vs-shakhtar-donetsk-1635732",
+  "fixtureId": 1635732,
+  "kickoff": "2026-12-09T17:45:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 656,
+    "en": "Slovan Bratislava"
+  },
+  "away": {
+    "id": 550,
+    "en": "Shakhtar Donetsk"
+  },
+  "observedAt": "2026-11-29T00:04:20.727Z",
+  "probs": {
+    "home": 0.2205,
+    "draw": 0.2096,
+    "away": 0.5699
+  },
+  "goalsAvg": {
+    "home": 1.338,
+    "away": 2.22
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

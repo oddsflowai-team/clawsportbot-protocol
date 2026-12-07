@@ -1,0 +1,31 @@
+{
+  "slug": "real-betis-vs-como-1635637",
+  "fixtureId": 1635637,
+  "kickoff": "2026-12-09T17:45:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 543,
+    "en": "Real Betis"
+  },
+  "away": {
+    "id": 895,
+    "en": "Como"
+  },
+  "observedAt": "2026-11-29T00:04:20.823Z",
+  "probs": {
+    "home": 0.3683,
+    "draw": 0.222,
+    "away": 0.4097
+  },
+  "goalsAvg": {
+    "home": 1.829,
+    "away": 1.934
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

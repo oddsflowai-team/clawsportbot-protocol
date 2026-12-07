@@ -1,0 +1,31 @@
+{
+  "slug": "vfb-stuttgart-vs-lille-1635740",
+  "fixtureId": 1635740,
+  "kickoff": "2026-12-09T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 172,
+    "en": "VfB Stuttgart"
+  },
+  "away": {
+    "id": 79,
+    "en": "Lille"
+  },
+  "observedAt": "2026-11-29T00:07:15.711Z",
+  "probs": {
+    "home": 0.5526,
+    "draw": 0.2119,
+    "away": 0.2355
+  },
+  "goalsAvg": {
+    "home": 2.198,
+    "away": 1.398
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

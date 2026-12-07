@@ -1,0 +1,31 @@
+{
+  "slug": "lask-vs-fenerbahce-1635676",
+  "fixtureId": 1635676,
+  "kickoff": "2026-12-09T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 1026,
+    "en": "LASK"
+  },
+  "away": {
+    "id": 611,
+    "en": "Fenerbahce"
+  },
+  "observedAt": "2026-11-29T00:09:24.811Z",
+  "probs": {
+    "home": 0.3606,
+    "draw": 0.2294,
+    "away": 0.41
+  },
+  "goalsAvg": {
+    "home": 1.718,
+    "away": 1.84
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

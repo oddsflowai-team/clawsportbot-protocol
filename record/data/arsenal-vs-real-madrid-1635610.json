@@ -1,0 +1,31 @@
+{
+  "slug": "arsenal-vs-real-madrid-1635610",
+  "fixtureId": 1635610,
+  "kickoff": "2026-12-09T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 42,
+    "en": "Arsenal"
+  },
+  "away": {
+    "id": 541,
+    "en": "Real Madrid"
+  },
+  "observedAt": "2026-11-29T00:10:03.268Z",
+  "probs": {
+    "home": 0.44445555444455553,
+    "draw": 0.22217778222177784,
+    "away": 0.3333666633336666
+  },
+  "goalsAvg": {
+    "home": 1.995,
+    "away": 1.716
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}

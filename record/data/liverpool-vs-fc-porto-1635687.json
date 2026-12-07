@@ -1,0 +1,31 @@
+{
+  "slug": "liverpool-vs-fc-porto-1635687",
+  "fixtureId": 1635687,
+  "kickoff": "2026-12-09T20:00:00.000Z",
+  "league": {
+    "id": 2,
+    "en": "UEFA Champions League"
+  },
+  "home": {
+    "id": 40,
+    "en": "Liverpool"
+  },
+  "away": {
+    "id": 212,
+    "en": "FC Porto"
+  },
+  "observedAt": "2026-11-29T00:12:35.130Z",
+  "probs": {
+    "home": 0.6448,
+    "draw": 0.1908,
+    "away": 0.1644
+  },
+  "goalsAvg": {
+    "home": 2.401,
+    "away": 1.157
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-07T22:10:06.637Z",
+  "updatedAt": "2026-12-07T22:10:06.637Z"
+}
