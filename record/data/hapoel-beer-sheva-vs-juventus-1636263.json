@@ -1,0 +1,31 @@
+{
+  "slug": "hapoel-beer-sheva-vs-juventus-1636263",
+  "fixtureId": 1636263,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 563,
+    "en": "Hapoel Beer Sheva"
+  },
+  "away": {
+    "id": 496,
+    "en": "Juventus"
+  },
+  "observedAt": "2026-11-30T00:27:39.055Z",
+  "probs": {
+    "home": 0.1176,
+    "draw": 0.1643,
+    "away": 0.7181
+  },
+  "goalsAvg": {
+    "home": 1.013,
+    "away": 2.647
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

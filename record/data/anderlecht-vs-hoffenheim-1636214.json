@@ -1,0 +1,31 @@
+{
+  "slug": "anderlecht-vs-hoffenheim-1636214",
+  "fixtureId": 1636214,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 554,
+    "en": "Anderlecht"
+  },
+  "away": {
+    "id": 167,
+    "en": "Hoffenheim"
+  },
+  "observedAt": "2026-11-30T00:32:40.889Z",
+  "probs": {
+    "home": 0.4026,
+    "draw": 0.2202,
+    "away": 0.3772
+  },
+  "goalsAvg": {
+    "home": 1.941,
+    "away": 1.877
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

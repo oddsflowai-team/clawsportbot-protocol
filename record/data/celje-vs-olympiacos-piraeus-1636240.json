@@ -1,0 +1,31 @@
+{
+  "slug": "celje-vs-olympiacos-piraeus-1636240",
+  "fixtureId": 1636240,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 4360,
+    "en": "Celje"
+  },
+  "away": {
+    "id": 553,
+    "en": "Olympiacos Piraeus"
+  },
+  "observedAt": "2026-11-30T00:53:46.481Z",
+  "probs": {
+    "home": 0.1863,
+    "draw": 0.2136,
+    "away": 0.6001
+  },
+  "goalsAvg": {
+    "home": 1.107,
+    "away": 2.116
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

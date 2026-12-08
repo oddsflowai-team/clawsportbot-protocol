@@ -1,0 +1,31 @@
+{
+  "slug": "az-alkmaar-vs-sturm-graz-1636221",
+  "fixtureId": 1636221,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 201,
+    "en": "AZ Alkmaar"
+  },
+  "away": {
+    "id": 637,
+    "en": "Sturm Graz"
+  },
+  "observedAt": "2026-11-30T00:25:00.723Z",
+  "probs": {
+    "home": 0.6478,
+    "draw": 0.1911,
+    "away": 0.1611
+  },
+  "goalsAvg": {
+    "home": 2.387,
+    "away": 1.13
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "ararat-armenia-vs-nec-nijmegen-1636216",
+  "fixtureId": 1636216,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 3683,
+    "en": "Ararat-Armenia"
+  },
+  "away": {
+    "id": 413,
+    "en": "NEC Nijmegen"
+  },
+  "observedAt": "2026-11-30T00:16:49.154Z",
+  "probs": {
+    "home": 0.1403,
+    "draw": 0.1806,
+    "away": 0.6791
+  },
+  "goalsAvg": {
+    "home": 1.064,
+    "away": 2.479
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

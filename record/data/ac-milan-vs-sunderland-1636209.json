@@ -1,0 +1,31 @@
+{
+  "slug": "ac-milan-vs-sunderland-1636209",
+  "fixtureId": 1636209,
+  "kickoff": "2026-12-10T20:00:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 489,
+    "en": "AC Milan"
+  },
+  "away": {
+    "id": 746,
+    "en": "Sunderland"
+  },
+  "observedAt": "2026-11-30T00:43:18.132Z",
+  "probs": {
+    "home": 0.519,
+    "draw": 0.2535,
+    "away": 0.2275
+  },
+  "goalsAvg": {
+    "home": 1.682,
+    "away": 1.037
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

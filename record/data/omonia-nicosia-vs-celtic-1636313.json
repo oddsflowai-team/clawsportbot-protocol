@@ -1,0 +1,31 @@
+{
+  "slug": "omonia-nicosia-vs-celtic-1636313",
+  "fixtureId": 1636313,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 3402,
+    "en": "Omonia Nicosia"
+  },
+  "away": {
+    "id": 247,
+    "en": "Celtic"
+  },
+  "observedAt": "2026-11-30T00:11:37.287Z",
+  "probs": {
+    "home": 0.3132,
+    "draw": 0.2233,
+    "away": 0.4635
+  },
+  "goalsAvg": {
+    "home": 1.629,
+    "away": 2.004
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

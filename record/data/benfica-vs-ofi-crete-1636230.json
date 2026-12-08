@@ -1,0 +1,31 @@
+{
+  "slug": "benfica-vs-ofi-crete-1636230",
+  "fixtureId": 1636230,
+  "kickoff": "2026-12-10T20:00:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 211,
+    "en": "Benfica"
+  },
+  "away": {
+    "id": 1124,
+    "en": "OFI Crete"
+  },
+  "observedAt": "2026-11-30T00:54:12.447Z",
+  "probs": {
+    "home": 0.8466,
+    "draw": 0.0968,
+    "away": 0.0566
+  },
+  "goalsAvg": {
+    "home": 3.589,
+    "away": 0.953
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "jagiellonia-bialystok-vs-crystal-palace-1636271",
+  "fixtureId": 1636271,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 336,
+    "en": "Jagiellonia Bialystok"
+  },
+  "away": {
+    "id": 52,
+    "en": "Crystal Palace"
+  },
+  "observedAt": "2026-11-30T00:30:07.426Z",
+  "probs": {
+    "home": 0.2165,
+    "draw": 0.2112,
+    "away": 0.5723
+  },
+  "goalsAvg": {
+    "home": 1.3,
+    "away": 2.191
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

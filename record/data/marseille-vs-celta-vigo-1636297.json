@@ -1,0 +1,31 @@
+{
+  "slug": "marseille-vs-celta-vigo-1636297",
+  "fixtureId": 1636297,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 81,
+    "en": "Marseille"
+  },
+  "away": {
+    "id": 538,
+    "en": "Celta Vigo"
+  },
+  "observedAt": "2026-11-30T00:24:41.522Z",
+  "probs": {
+    "home": 0.4393,
+    "draw": 0.2711,
+    "away": 0.2896
+  },
+  "goalsAvg": {
+    "home": 1.47,
+    "away": 1.149
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

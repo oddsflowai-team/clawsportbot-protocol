@@ -1,0 +1,31 @@
+{
+  "slug": "rennes-vs-dinamo-zagreb-1636323",
+  "fixtureId": 1636323,
+  "kickoff": "2026-12-10T17:45:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 94,
+    "en": "Rennes"
+  },
+  "away": {
+    "id": 620,
+    "en": "Dinamo Zagreb"
+  },
+  "observedAt": "2026-11-30T00:14:12.793Z",
+  "probs": {
+    "home": 0.5327,
+    "draw": 0.2287,
+    "away": 0.2386
+  },
+  "goalsAvg": {
+    "home": 1.963,
+    "away": 1.26
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-08T22:10:06.190Z",
+  "updatedAt": "2026-12-08T22:10:06.190Z"
+}

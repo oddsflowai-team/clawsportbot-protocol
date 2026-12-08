@@ -654,8 +654,8 @@ atletico-madrid-vs-real-betis-1570475,La Liga,2026-12-06T20:00:00.000Z,Atletico 
 venezia-vs-sassuolo-1550226,Serie A,2026-12-07T17:30:00.000Z,Venezia,Sassuolo,0.42814281428142814,0.24012401240124012,0.3317331733173317,2026-12-05T22:10:02.226Z,settled,2,1,hit,2026-12-07T22:10:06.637Z
 fiorentina-vs-cagliari-1550219,Serie A,2026-12-07T19:45:00.000Z,Fiorentina,Cagliari,0.5828,0.2198,0.1974,2026-12-05T22:10:02.226Z,settled,3,1,hit,2026-12-08T10:10:04.560Z
 sevilla-vs-malaga-1570481,La Liga,2026-12-07T20:00:00.000Z,Sevilla,Malaga,0.6511,0.2136,0.1353,2026-12-05T22:10:02.226Z,settled,6,1,hit,2026-12-08T10:10:04.560Z
-viking-vs-feyenoord-1635744,UEFA Champions League,2026-12-08T17:45:00.000Z,Viking,Feyenoord,0.36116388361163887,0.22747725227477253,0.41135886411358863,2026-12-06T22:10:07.153Z,upcoming,,,,
-villarreal-vs-sabah-fa-1635749,UEFA Champions League,2026-12-08T17:45:00.000Z,Villarreal,Sabah FA,0.7849215078492151,0.12348765123487651,0.09159084091590841,2026-12-06T22:10:07.153Z,upcoming,,,,
+viking-vs-feyenoord-1635744,UEFA Champions League,2026-12-08T17:45:00.000Z,Viking,Feyenoord,0.36116388361163887,0.22747725227477253,0.41135886411358863,2026-12-06T22:10:07.153Z,settled,3,2,miss,2026-12-08T22:10:06.190Z
+villarreal-vs-sabah-fa-1635749,UEFA Champions League,2026-12-08T17:45:00.000Z,Villarreal,Sabah FA,0.7849215078492151,0.12348765123487651,0.09159084091590841,2026-12-06T22:10:07.153Z,settled,4,2,hit,2026-12-08T22:10:06.190Z
 aek-athens-vs-galatasaray-1635608,UEFA Champions League,2026-12-08T20:00:00.000Z,AEK Athens,Galatasaray,0.4057,0.2217,0.3726,2026-12-06T22:10:07.153Z,upcoming,,,,
 as-roma-vs-sporting-cp-1635615,UEFA Champions League,2026-12-08T20:00:00.000Z,AS Roma,Sporting CP,0.5953,0.2008,0.2039,2026-12-06T22:10:07.153Z,upcoming,,,,
 aston-villa-vs-paris-saint-germain-1635618,UEFA Champions League,2026-12-08T20:00:00.000Z,Aston Villa,Paris Saint-Germain,0.262,0.214,0.524,2026-12-06T22:10:07.153Z,upcoming,,,,
@@ -672,3 +672,15 @@ lens-vs-bodo-glimt-1635680,UEFA Champions League,2026-12-09T20:00:00.000Z,Lens,B
 liverpool-vs-fc-porto-1635687,UEFA Champions League,2026-12-09T20:00:00.000Z,Liverpool,FC Porto,0.6448,0.1908,0.1644,2026-12-07T22:10:06.637Z,upcoming,,,,
 psv-eindhoven-vs-atletico-madrid-1635706,UEFA Champions League,2026-12-09T20:00:00.000Z,PSV Eindhoven,Atletico Madrid,0.2758,0.2189,0.5053,2026-12-07T22:10:06.637Z,upcoming,,,,
 vfb-stuttgart-vs-lille-1635740,UEFA Champions League,2026-12-09T20:00:00.000Z,VfB Stuttgart,Lille,0.5526,0.2119,0.2355,2026-12-07T22:10:06.637Z,upcoming,,,,
+anderlecht-vs-hoffenheim-1636214,UEFA Europa League,2026-12-10T17:45:00.000Z,Anderlecht,Hoffenheim,0.4026,0.2202,0.3772,2026-12-08T22:10:06.190Z,upcoming,,,,
+ararat-armenia-vs-nec-nijmegen-1636216,UEFA Europa League,2026-12-10T17:45:00.000Z,Ararat-Armenia,NEC Nijmegen,0.1403,0.1806,0.6791,2026-12-08T22:10:06.190Z,upcoming,,,,
+az-alkmaar-vs-sturm-graz-1636221,UEFA Europa League,2026-12-10T17:45:00.000Z,AZ Alkmaar,Sturm Graz,0.6478,0.1911,0.1611,2026-12-08T22:10:06.190Z,upcoming,,,,
+celje-vs-olympiacos-piraeus-1636240,UEFA Europa League,2026-12-10T17:45:00.000Z,Celje,Olympiacos Piraeus,0.1863,0.2136,0.6001,2026-12-08T22:10:06.190Z,upcoming,,,,
+hapoel-beer-sheva-vs-juventus-1636263,UEFA Europa League,2026-12-10T17:45:00.000Z,Hapoel Beer Sheva,Juventus,0.1176,0.1643,0.7181,2026-12-08T22:10:06.190Z,upcoming,,,,
+jagiellonia-bialystok-vs-crystal-palace-1636271,UEFA Europa League,2026-12-10T17:45:00.000Z,Jagiellonia Bialystok,Crystal Palace,0.2165,0.2112,0.5723,2026-12-08T22:10:06.190Z,upcoming,,,,
+marseille-vs-celta-vigo-1636297,UEFA Europa League,2026-12-10T17:45:00.000Z,Marseille,Celta Vigo,0.4393,0.2711,0.2896,2026-12-08T22:10:06.190Z,upcoming,,,,
+omonia-nicosia-vs-celtic-1636313,UEFA Europa League,2026-12-10T17:45:00.000Z,Omonia Nicosia,Celtic,0.3132,0.2233,0.4635,2026-12-08T22:10:06.190Z,upcoming,,,,
+rennes-vs-dinamo-zagreb-1636323,UEFA Europa League,2026-12-10T17:45:00.000Z,Rennes,Dinamo Zagreb,0.5327,0.2287,0.2386,2026-12-08T22:10:06.190Z,upcoming,,,,
+ac-milan-vs-sunderland-1636209,UEFA Europa League,2026-12-10T20:00:00.000Z,AC Milan,Sunderland,0.519,0.2535,0.2275,2026-12-08T22:10:06.190Z,upcoming,,,,
+bayer-leverkusen-vs-besiktas-1636226,UEFA Europa League,2026-12-10T20:00:00.000Z,Bayer Leverkusen,Besiktas,0.6113,0.1947,0.194,2026-12-08T22:10:06.190Z,upcoming,,,,
+benfica-vs-ofi-crete-1636230,UEFA Europa League,2026-12-10T20:00:00.000Z,Benfica,OFI Crete,0.8466,0.0968,0.0566,2026-12-08T22:10:06.190Z,upcoming,,,,
