@@ -1,0 +1,31 @@
+{
+  "slug": "lyon-vs-royale-union-saint-gilloise-1636292",
+  "fixtureId": 1636292,
+  "kickoff": "2026-12-10T20:00:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 80,
+    "en": "Lyon"
+  },
+  "away": {
+    "id": 1393,
+    "en": "Royale Union Saint-Gilloise"
+  },
+  "observedAt": "2026-11-30T00:46:03.858Z",
+  "probs": {
+    "home": 0.4474,
+    "draw": 0.2483,
+    "away": 0.3043
+  },
+  "goalsAvg": {
+    "home": 1.688,
+    "away": 1.359
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-09T10:10:06.294Z",
+  "updatedAt": "2026-12-09T10:10:06.294Z"
+}

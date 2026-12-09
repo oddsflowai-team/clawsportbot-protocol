@@ -1,0 +1,31 @@
+{
+  "slug": "bournemouth-vs-plzen-1636237",
+  "fixtureId": 1636237,
+  "kickoff": "2026-12-10T20:00:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 35,
+    "en": "Bournemouth"
+  },
+  "away": {
+    "id": 567,
+    "en": "Plzen"
+  },
+  "observedAt": "2026-11-30T00:48:32.427Z",
+  "probs": {
+    "home": 0.8174,
+    "draw": 0.1226,
+    "away": 0.06
+  },
+  "goalsAvg": {
+    "home": 2.938,
+    "away": 0.722
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-09T10:10:06.294Z",
+  "updatedAt": "2026-12-09T10:10:06.294Z"
+}

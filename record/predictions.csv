@@ -656,13 +656,13 @@ fiorentina-vs-cagliari-1550219,Serie A,2026-12-07T19:45:00.000Z,Fiorentina,Cagli
 sevilla-vs-malaga-1570481,La Liga,2026-12-07T20:00:00.000Z,Sevilla,Malaga,0.6511,0.2136,0.1353,2026-12-05T22:10:02.226Z,settled,6,1,hit,2026-12-08T10:10:04.560Z
 viking-vs-feyenoord-1635744,UEFA Champions League,2026-12-08T17:45:00.000Z,Viking,Feyenoord,0.36116388361163887,0.22747725227477253,0.41135886411358863,2026-12-06T22:10:07.153Z,settled,3,2,miss,2026-12-08T22:10:06.190Z
 villarreal-vs-sabah-fa-1635749,UEFA Champions League,2026-12-08T17:45:00.000Z,Villarreal,Sabah FA,0.7849215078492151,0.12348765123487651,0.09159084091590841,2026-12-06T22:10:07.153Z,settled,4,2,hit,2026-12-08T22:10:06.190Z
-aek-athens-vs-galatasaray-1635608,UEFA Champions League,2026-12-08T20:00:00.000Z,AEK Athens,Galatasaray,0.4057,0.2217,0.3726,2026-12-06T22:10:07.153Z,upcoming,,,,
-as-roma-vs-sporting-cp-1635615,UEFA Champions League,2026-12-08T20:00:00.000Z,AS Roma,Sporting CP,0.5953,0.2008,0.2039,2026-12-06T22:10:07.153Z,upcoming,,,,
-aston-villa-vs-paris-saint-germain-1635618,UEFA Champions League,2026-12-08T20:00:00.000Z,Aston Villa,Paris Saint-Germain,0.262,0.214,0.524,2026-12-06T22:10:07.153Z,upcoming,,,,
-barcelona-vs-manchester-city-1635626,UEFA Champions League,2026-12-08T20:00:00.000Z,Barcelona,Manchester City,0.5416458354164583,0.1860813918608139,0.2722727727227277,2026-12-06T22:10:07.153Z,upcoming,,,,
-bayern-munich-vs-slavia-praha-1635633,UEFA Champions League,2026-12-08T20:00:00.000Z,Bayern Munich,Slavia Praha,0.8189818981898189,0.1079107910791079,0.0731073107310731,2026-12-06T22:10:07.153Z,upcoming,,,,
-manchester-united-vs-rb-leipzig-1635696,UEFA Champions League,2026-12-08T20:00:00.000Z,Manchester United,RB Leipzig,0.5106,0.2057,0.2837,2026-12-06T22:10:07.153Z,upcoming,,,,
-napoli-vs-club-brugge-1635699,UEFA Champions League,2026-12-08T20:00:00.000Z,Napoli,Club Brugge,0.5393539353935394,0.20942094209420942,0.2512251225122512,2026-12-06T22:10:07.153Z,upcoming,,,,
+aek-athens-vs-galatasaray-1635608,UEFA Champions League,2026-12-08T20:00:00.000Z,AEK Athens,Galatasaray,0.4057,0.2217,0.3726,2026-12-06T22:10:07.153Z,settled,3,3,miss,2026-12-09T10:10:06.294Z
+as-roma-vs-sporting-cp-1635615,UEFA Champions League,2026-12-08T20:00:00.000Z,AS Roma,Sporting CP,0.5953,0.2008,0.2039,2026-12-06T22:10:07.153Z,settled,0,0,miss,2026-12-09T10:10:06.294Z
+aston-villa-vs-paris-saint-germain-1635618,UEFA Champions League,2026-12-08T20:00:00.000Z,Aston Villa,Paris Saint-Germain,0.262,0.214,0.524,2026-12-06T22:10:07.153Z,settled,1,1,miss,2026-12-09T10:10:06.294Z
+barcelona-vs-manchester-city-1635626,UEFA Champions League,2026-12-08T20:00:00.000Z,Barcelona,Manchester City,0.5416458354164583,0.1860813918608139,0.2722727727227277,2026-12-06T22:10:07.153Z,settled,2,1,hit,2026-12-09T10:10:06.294Z
+bayern-munich-vs-slavia-praha-1635633,UEFA Champions League,2026-12-08T20:00:00.000Z,Bayern Munich,Slavia Praha,0.8189818981898189,0.1079107910791079,0.0731073107310731,2026-12-06T22:10:07.153Z,settled,3,5,miss,2026-12-09T10:10:06.294Z
+manchester-united-vs-rb-leipzig-1635696,UEFA Champions League,2026-12-08T20:00:00.000Z,Manchester United,RB Leipzig,0.5106,0.2057,0.2837,2026-12-06T22:10:07.153Z,settled,1,1,miss,2026-12-09T10:10:06.294Z
+napoli-vs-club-brugge-1635699,UEFA Champions League,2026-12-08T20:00:00.000Z,Napoli,Club Brugge,0.5393539353935394,0.20942094209420942,0.2512251225122512,2026-12-06T22:10:07.153Z,settled,2,1,hit,2026-12-09T10:10:06.294Z
 real-betis-vs-como-1635637,UEFA Champions League,2026-12-09T17:45:00.000Z,Real Betis,Como,0.3683,0.222,0.4097,2026-12-07T22:10:06.637Z,upcoming,,,,
 slovan-bratislava-vs-shakhtar-donetsk-1635732,UEFA Champions League,2026-12-09T17:45:00.000Z,Slovan Bratislava,Shakhtar Donetsk,0.2205,0.2096,0.5699,2026-12-07T22:10:06.637Z,upcoming,,,,
 arsenal-vs-real-madrid-1635610,UEFA Champions League,2026-12-09T20:00:00.000Z,Arsenal,Real Madrid,0.44445555444455553,0.22217778222177784,0.3333666633336666,2026-12-07T22:10:06.637Z,upcoming,,,,
@@ -684,3 +684,9 @@ rennes-vs-dinamo-zagreb-1636323,UEFA Europa League,2026-12-10T17:45:00.000Z,Renn
 ac-milan-vs-sunderland-1636209,UEFA Europa League,2026-12-10T20:00:00.000Z,AC Milan,Sunderland,0.519,0.2535,0.2275,2026-12-08T22:10:06.190Z,upcoming,,,,
 bayer-leverkusen-vs-besiktas-1636226,UEFA Europa League,2026-12-10T20:00:00.000Z,Bayer Leverkusen,Besiktas,0.6113,0.1947,0.194,2026-12-08T22:10:06.190Z,upcoming,,,,
 benfica-vs-ofi-crete-1636230,UEFA Europa League,2026-12-10T20:00:00.000Z,Benfica,OFI Crete,0.8466,0.0968,0.0566,2026-12-08T22:10:06.190Z,upcoming,,,,
+bournemouth-vs-plzen-1636237,UEFA Europa League,2026-12-10T20:00:00.000Z,Bournemouth,Plzen,0.8174,0.1226,0.06,2026-12-09T10:10:06.294Z,upcoming,,,,
+lech-poznan-vs-ferencvaros-1636281,UEFA Europa League,2026-12-10T20:00:00.000Z,Lech Poznan,Ferencvaros,0.3843,0.2477,0.368,2026-12-09T10:10:06.294Z,upcoming,,,,
+levski-sofia-vs-lillestrom-1636284,UEFA Europa League,2026-12-10T20:00:00.000Z,Levski Sofia,Lillestrom,0.5579,0.2348,0.2073,2026-12-09T10:10:06.294Z,upcoming,,,,
+lyon-vs-royale-union-saint-gilloise-1636292,UEFA Europa League,2026-12-10T20:00:00.000Z,Lyon,Royale Union Saint-Gilloise,0.4474,0.2483,0.3043,2026-12-09T10:10:06.294Z,upcoming,,,,
+real-sociedad-vs-torreense-1636322,UEFA Europa League,2026-12-10T20:00:00.000Z,Real Sociedad,Torreense,0.8138,0.1181,0.0681,2026-12-09T10:10:06.294Z,upcoming,,,,
+red-bull-salzburg-vs-sparta-prague-1636331,UEFA Europa League,2026-12-10T20:00:00.000Z,Red Bull Salzburg,Sparta Prague,0.4837,0.2177,0.2986,2026-12-09T10:10:06.294Z,upcoming,,,,

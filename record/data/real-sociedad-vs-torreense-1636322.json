@@ -1,0 +1,31 @@
+{
+  "slug": "real-sociedad-vs-torreense-1636322",
+  "fixtureId": 1636322,
+  "kickoff": "2026-12-10T20:00:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 548,
+    "en": "Real Sociedad"
+  },
+  "away": {
+    "id": 4799,
+    "en": "Torreense"
+  },
+  "observedAt": "2026-11-30T00:40:30.395Z",
+  "probs": {
+    "home": 0.8138,
+    "draw": 0.1181,
+    "away": 0.0681
+  },
+  "goalsAvg": {
+    "home": 3.164,
+    "away": 0.885
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-09T10:10:06.294Z",
+  "updatedAt": "2026-12-09T10:10:06.294Z"
+}

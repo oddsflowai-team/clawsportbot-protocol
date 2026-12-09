@@ -1,0 +1,31 @@
+{
+  "slug": "red-bull-salzburg-vs-sparta-prague-1636331",
+  "fixtureId": 1636331,
+  "kickoff": "2026-12-10T20:00:00.000Z",
+  "league": {
+    "id": 3,
+    "en": "UEFA Europa League"
+  },
+  "home": {
+    "id": 571,
+    "en": "Red Bull Salzburg"
+  },
+  "away": {
+    "id": 628,
+    "en": "Sparta Prague"
+  },
+  "observedAt": "2026-11-30T00:35:05.614Z",
+  "probs": {
+    "home": 0.4837,
+    "draw": 0.2177,
+    "away": 0.2986
+  },
+  "goalsAvg": {
+    "home": 2.103,
+    "away": 1.635
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-09T10:10:06.294Z",
+  "updatedAt": "2026-12-09T10:10:06.294Z"
+}
