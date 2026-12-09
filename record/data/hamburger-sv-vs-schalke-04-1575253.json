@@ -1,0 +1,31 @@
+{
+  "slug": "hamburger-sv-vs-schalke-04-1575253",
+  "fixtureId": 1575253,
+  "kickoff": "2026-12-11T19:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 175,
+    "en": "Hamburger SV"
+  },
+  "away": {
+    "id": 174,
+    "en": "Schalke 04"
+  },
+  "observedAt": "2026-12-01T00:45:12.828Z",
+  "probs": {
+    "home": 0.4315,
+    "draw": 0.2462,
+    "away": 0.3223
+  },
+  "goalsAvg": {
+    "home": 1.688,
+    "away": 1.435
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-09T22:10:06.799Z",
+  "updatedAt": "2026-12-09T22:10:06.799Z"
+}
