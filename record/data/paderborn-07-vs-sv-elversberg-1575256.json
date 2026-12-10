@@ -1,0 +1,31 @@
+{
+  "slug": "paderborn-07-vs-sv-elversberg-1575256",
+  "fixtureId": 1575256,
+  "kickoff": "2026-12-12T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 185,
+    "en": "Paderborn 07"
+  },
+  "away": {
+    "id": 1660,
+    "en": "SV Elversberg"
+  },
+  "observedAt": "2026-12-02T00:35:13.064Z",
+  "probs": {
+    "home": 0.4404,
+    "draw": 0.2289,
+    "away": 0.3307
+  },
+  "goalsAvg": {
+    "home": 1.9,
+    "away": 1.631
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-10T22:10:06.767Z",
+  "updatedAt": "2026-12-10T22:10:06.767Z"
+}

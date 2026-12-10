@@ -1,0 +1,31 @@
+{
+  "slug": "borussia-dortmund-vs-augsburg-1575250",
+  "fixtureId": 1575250,
+  "kickoff": "2026-12-12T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 165,
+    "en": "Borussia Dortmund"
+  },
+  "away": {
+    "id": 170,
+    "en": "Augsburg"
+  },
+  "observedAt": "2026-12-02T00:35:37.902Z",
+  "probs": {
+    "home": 0.6648,
+    "draw": 0.1794,
+    "away": 0.1558
+  },
+  "goalsAvg": {
+    "home": 2.564,
+    "away": 1.2
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-10T22:10:06.767Z",
+  "updatedAt": "2026-12-10T22:10:06.767Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "1-fc-koln-vs-rb-leipzig-1575254",
+  "fixtureId": 1575254,
+  "kickoff": "2026-12-12T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 192,
+    "en": "1. FC Köln"
+  },
+  "away": {
+    "id": 173,
+    "en": "RB Leipzig"
+  },
+  "observedAt": "2026-12-02T00:32:37.480Z",
+  "probs": {
+    "home": 0.2608,
+    "draw": 0.2123,
+    "away": 0.5269
+  },
+  "goalsAvg": {
+    "home": 1.523,
+    "away": 2.201
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-10T22:10:06.767Z",
+  "updatedAt": "2026-12-10T22:10:06.767Z"
+}

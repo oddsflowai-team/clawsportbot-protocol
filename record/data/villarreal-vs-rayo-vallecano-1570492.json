@@ -1,0 +1,31 @@
+{
+  "slug": "villarreal-vs-rayo-vallecano-1570492",
+  "fixtureId": 1570492,
+  "kickoff": "2026-12-12T15:15:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 533,
+    "en": "Villarreal"
+  },
+  "away": {
+    "id": 728,
+    "en": "Rayo Vallecano"
+  },
+  "observedAt": "2026-12-03T00:44:33.537Z",
+  "probs": {
+    "home": 0.5825582558255825,
+    "draw": 0.20292029202920292,
+    "away": 0.2145214521452145
+  },
+  "goalsAvg": {
+    "home": 2.316,
+    "away": 1.369
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-10T22:10:06.767Z",
+  "updatedAt": "2026-12-10T22:10:06.767Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "paris-saint-germain-vs-paris-fc-1552852",
+  "fixtureId": 1552852,
+  "kickoff": "2026-12-12T16:15:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 85,
+    "en": "Paris Saint-Germain"
+  },
+  "away": {
+    "id": 114,
+    "en": "Paris FC"
+  },
+  "observedAt": "2026-12-02T00:45:44.423Z",
+  "probs": {
+    "home": 0.6563,
+    "draw": 0.1831,
+    "away": 0.1606
+  },
+  "goalsAvg": {
+    "home": 2.517,
+    "away": 1.201
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-10T22:10:06.767Z",
+  "updatedAt": "2026-12-10T22:10:06.767Z"
+}

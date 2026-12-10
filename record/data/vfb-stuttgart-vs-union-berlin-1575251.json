@@ -1,0 +1,31 @@
+{
+  "slug": "vfb-stuttgart-vs-union-berlin-1575251",
+  "fixtureId": 1575251,
+  "kickoff": "2026-12-12T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 172,
+    "en": "VfB Stuttgart"
+  },
+  "away": {
+    "id": 182,
+    "en": "Union Berlin"
+  },
+  "observedAt": "2026-12-02T00:33:00.612Z",
+  "probs": {
+    "home": 0.7213,
+    "draw": 0.1616,
+    "away": 0.1171
+  },
+  "goalsAvg": {
+    "home": 2.693,
+    "away": 1.032
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-10T22:10:06.767Z",
+  "updatedAt": "2026-12-10T22:10:06.767Z"
+}

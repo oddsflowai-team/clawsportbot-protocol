@@ -1,0 +1,31 @@
+{
+  "slug": "liverpool-vs-leeds-united-1557514",
+  "fixtureId": 1557514,
+  "kickoff": "2026-12-12T15:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 40,
+    "en": "Liverpool"
+  },
+  "away": {
+    "id": 63,
+    "en": "Leeds United"
+  },
+  "observedAt": "2026-12-02T23:36:24.188Z",
+  "probs": {
+    "home": 0.5579,
+    "draw": 0.2237,
+    "away": 0.2184
+  },
+  "goalsAvg": {
+    "home": 2.019,
+    "away": 1.202
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-10T22:10:06.767Z",
+  "updatedAt": "2026-12-10T22:10:06.767Z"
+}
