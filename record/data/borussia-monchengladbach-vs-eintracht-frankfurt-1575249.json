@@ -1,0 +1,31 @@
+{
+  "slug": "borussia-monchengladbach-vs-eintracht-frankfurt-1575249",
+  "fixtureId": 1575249,
+  "kickoff": "2026-12-12T17:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 163,
+    "en": "Borussia Mönchengladbach"
+  },
+  "away": {
+    "id": 169,
+    "en": "Eintracht Frankfurt"
+  },
+  "observedAt": "2026-12-02T00:48:26.485Z",
+  "probs": {
+    "home": 0.3611,
+    "draw": 0.2213,
+    "away": 0.4176
+  },
+  "goalsAvg": {
+    "home": 1.817,
+    "away": 1.96
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T10:10:03.273Z",
+  "updatedAt": "2026-12-11T10:10:03.273Z"
+}

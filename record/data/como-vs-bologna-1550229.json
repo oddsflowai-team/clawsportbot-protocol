@@ -1,0 +1,31 @@
+{
+  "slug": "como-vs-bologna-1550229",
+  "fixtureId": 1550229,
+  "kickoff": "2026-12-12T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 895,
+    "en": "Como"
+  },
+  "away": {
+    "id": 500,
+    "en": "Bologna"
+  },
+  "observedAt": "2026-12-02T01:04:23.278Z",
+  "probs": {
+    "home": 0.6221,
+    "draw": 0.2068,
+    "away": 0.1711
+  },
+  "goalsAvg": {
+    "home": 2.18,
+    "away": 1.068
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T10:10:03.273Z",
+  "updatedAt": "2026-12-11T10:10:03.273Z"
+}

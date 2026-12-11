@@ -1,0 +1,31 @@
+{
+  "slug": "nice-vs-lens-1552851",
+  "fixtureId": 1552851,
+  "kickoff": "2026-12-12T19:45:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 84,
+    "en": "Nice"
+  },
+  "away": {
+    "id": 116,
+    "en": "Lens"
+  },
+  "observedAt": "2026-12-02T01:05:56.728Z",
+  "probs": {
+    "home": 0.4126,
+    "draw": 0.2399,
+    "away": 0.3475
+  },
+  "goalsAvg": {
+    "home": 1.723,
+    "away": 1.569
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T10:10:03.273Z",
+  "updatedAt": "2026-12-11T10:10:03.273Z"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "angers-vs-strasbourg-1552846",
+  "fixtureId": 1552846,
+  "kickoff": "2026-12-12T19:45:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 77,
+    "en": "Angers"
+  },
+  "away": {
+    "id": 95,
+    "en": "Strasbourg"
+  },
+  "observedAt": "2026-12-02T01:07:09.909Z",
+  "probs": {
+    "home": 0.2447,
+    "draw": 0.2287,
+    "away": 0.5266
+  },
+  "goalsAvg": {
+    "home": 1.289,
+    "away": 1.965
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T10:10:03.273Z",
+  "updatedAt": "2026-12-11T10:10:03.273Z"
+}
