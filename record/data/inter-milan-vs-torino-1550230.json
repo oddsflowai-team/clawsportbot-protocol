@@ -1,0 +1,31 @@
+{
+  "slug": "inter-milan-vs-torino-1550230",
+  "fixtureId": 1550230,
+  "kickoff": "2026-12-13T14:00:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 505,
+    "en": "Inter Milan"
+  },
+  "away": {
+    "id": 503,
+    "en": "Torino"
+  },
+  "observedAt": "2026-12-03T00:28:57.876Z",
+  "probs": {
+    "home": 0.7824,
+    "draw": 0.14,
+    "away": 0.0776
+  },
+  "goalsAvg": {
+    "home": 2.786,
+    "away": 0.802
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}

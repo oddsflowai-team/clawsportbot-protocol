@@ -1,0 +1,31 @@
+{
+  "slug": "deportivo-la-coruna-vs-athletic-bilbao-1570485",
+  "fixtureId": 1570485,
+  "kickoff": "2026-12-13T15:15:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 544,
+    "en": "Deportivo La Coruna"
+  },
+  "away": {
+    "id": 531,
+    "en": "Athletic Bilbao"
+  },
+  "observedAt": "2026-12-03T00:39:02.214Z",
+  "probs": {
+    "home": 0.313,
+    "draw": 0.2727,
+    "away": 0.4143
+  },
+  "goalsAvg": {
+    "home": 1.206,
+    "away": 1.424
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}

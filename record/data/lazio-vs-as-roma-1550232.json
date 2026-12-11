@@ -1,0 +1,31 @@
+{
+  "slug": "lazio-vs-as-roma-1550232",
+  "fixtureId": 1550232,
+  "kickoff": "2026-12-13T11:30:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 487,
+    "en": "Lazio"
+  },
+  "away": {
+    "id": 497,
+    "en": "AS Roma"
+  },
+  "observedAt": "2026-12-03T00:15:07.914Z",
+  "probs": {
+    "home": 0.3118,
+    "draw": 0.2244,
+    "away": 0.4638
+  },
+  "goalsAvg": {
+    "home": 1.612,
+    "away": 1.989
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}

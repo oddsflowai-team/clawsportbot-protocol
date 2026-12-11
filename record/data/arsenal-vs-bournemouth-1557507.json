@@ -1,0 +1,31 @@
+{
+  "slug": "arsenal-vs-bournemouth-1557507",
+  "fixtureId": 1557507,
+  "kickoff": "2026-12-13T14:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 42,
+    "en": "Arsenal"
+  },
+  "away": {
+    "id": 35,
+    "en": "Bournemouth"
+  },
+  "observedAt": "2026-12-03T00:26:23.655Z",
+  "probs": {
+    "home": 0.5944,
+    "draw": 0.2201,
+    "away": 0.1855
+  },
+  "goalsAvg": {
+    "home": 2.031,
+    "away": 1.055
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}

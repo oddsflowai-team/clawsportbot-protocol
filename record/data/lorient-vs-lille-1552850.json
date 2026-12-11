@@ -1,0 +1,31 @@
+{
+  "slug": "lorient-vs-lille-1552850",
+  "fixtureId": 1552850,
+  "kickoff": "2026-12-13T14:00:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 97,
+    "en": "Lorient"
+  },
+  "away": {
+    "id": 79,
+    "en": "Lille"
+  },
+  "observedAt": "2026-12-03T00:28:34.063Z",
+  "probs": {
+    "home": 0.3055305530553055,
+    "draw": 0.2794279427942794,
+    "away": 0.415041504150415
+  },
+  "goalsAvg": {
+    "home": 1.143,
+    "away": 1.374
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}

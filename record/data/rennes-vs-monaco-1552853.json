@@ -1,0 +1,31 @@
+{
+  "slug": "rennes-vs-monaco-1552853",
+  "fixtureId": 1552853,
+  "kickoff": "2026-12-13T16:15:00.000Z",
+  "league": {
+    "id": 61,
+    "en": "Ligue 1"
+  },
+  "home": {
+    "id": 94,
+    "en": "Rennes"
+  },
+  "away": {
+    "id": 91,
+    "en": "Monaco"
+  },
+  "observedAt": "2026-12-03T00:49:27.534Z",
+  "probs": {
+    "home": 0.4081408140814082,
+    "draw": 0.22952295229522954,
+    "away": 0.36233623362336237
+  },
+  "goalsAvg": {
+    "home": 1.835,
+    "away": 1.722
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}

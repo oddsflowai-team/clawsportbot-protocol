@@ -1,0 +1,31 @@
+{
+  "slug": "brighton-vs-everton-1557508",
+  "fixtureId": 1557508,
+  "kickoff": "2026-12-13T14:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 51,
+    "en": "Brighton"
+  },
+  "away": {
+    "id": 45,
+    "en": "Everton"
+  },
+  "observedAt": "2026-12-03T00:22:58.497Z",
+  "probs": {
+    "home": 0.5815,
+    "draw": 0.2211,
+    "away": 0.1974
+  },
+  "goalsAvg": {
+    "home": 2.034,
+    "away": 1.113
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}

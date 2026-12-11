@@ -1,0 +1,31 @@
+{
+  "slug": "atletico-madrid-vs-valencia-1570483",
+  "fixtureId": 1570483,
+  "kickoff": "2026-12-13T13:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 530,
+    "en": "Atletico Madrid"
+  },
+  "away": {
+    "id": 532,
+    "en": "Valencia"
+  },
+  "observedAt": "2026-12-03T00:38:45.277Z",
+  "probs": {
+    "home": 0.7090000000000001,
+    "draw": 0.17970000000000003,
+    "away": 0.11130000000000001
+  },
+  "goalsAvg": {
+    "home": 2.356,
+    "away": 0.835
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-11T22:10:06.184Z",
+  "updatedAt": "2026-12-11T22:10:06.184Z"
+}
