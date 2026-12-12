@@ -690,10 +690,10 @@ levski-sofia-vs-lillestrom-1636284,UEFA Europa League,2026-12-10T20:00:00.000Z,L
 lyon-vs-royale-union-saint-gilloise-1636292,UEFA Europa League,2026-12-10T20:00:00.000Z,Lyon,Royale Union Saint-Gilloise,0.4474,0.2483,0.3043,2026-12-09T10:10:06.294Z,settled,2,2,miss,2026-12-11T10:10:03.273Z
 real-sociedad-vs-torreense-1636322,UEFA Europa League,2026-12-10T20:00:00.000Z,Real Sociedad,Torreense,0.8138,0.1181,0.0681,2026-12-09T10:10:06.294Z,settled,3,2,hit,2026-12-11T10:10:03.273Z
 red-bull-salzburg-vs-sparta-prague-1636331,UEFA Europa League,2026-12-10T20:00:00.000Z,Red Bull Salzburg,Sparta Prague,0.4837,0.2177,0.2986,2026-12-09T10:10:06.294Z,settled,1,0,hit,2026-12-11T10:10:03.273Z
-hamburger-sv-vs-schalke-04-1575253,Bundesliga,2026-12-11T19:30:00.000Z,Hamburger SV,Schalke 04,0.4315,0.2462,0.3223,2026-12-09T22:10:06.799Z,upcoming,,,,
-auxerre-vs-toulouse-1552847,Ligue 1,2026-12-11T19:45:00.000Z,Auxerre,Toulouse,0.2642,0.2558,0.48,2026-12-09T22:10:06.799Z,upcoming,,,,
-udinese-vs-frosinone-1550236,Serie A,2026-12-11T19:45:00.000Z,Udinese,Frosinone,0.3476,0.2284,0.424,2026-12-09T22:10:06.799Z,upcoming,,,,
-elche-vs-sevilla-1570486,La Liga,2026-12-11T20:00:00.000Z,Elche,Sevilla,0.2924,0.2752,0.4324,2026-12-09T22:10:06.799Z,upcoming,,,,
+hamburger-sv-vs-schalke-04-1575253,Bundesliga,2026-12-11T19:30:00.000Z,Hamburger SV,Schalke 04,0.4315,0.2462,0.3223,2026-12-09T22:10:06.799Z,settled,1,3,miss,2026-12-12T10:10:01.132Z
+auxerre-vs-toulouse-1552847,Ligue 1,2026-12-11T19:45:00.000Z,Auxerre,Toulouse,0.2642,0.2558,0.48,2026-12-09T22:10:06.799Z,settled,1,1,miss,2026-12-12T10:10:01.132Z
+udinese-vs-frosinone-1550236,Serie A,2026-12-11T19:45:00.000Z,Udinese,Frosinone,0.3476,0.2284,0.424,2026-12-09T22:10:06.799Z,settled,2,3,hit,2026-12-12T10:10:01.132Z
+elche-vs-sevilla-1570486,La Liga,2026-12-11T20:00:00.000Z,Elche,Sevilla,0.2924,0.2752,0.4324,2026-12-09T22:10:06.799Z,settled,0,0,miss,2026-12-12T10:10:01.132Z
 levante-vs-alaves-1570488,La Liga,2026-12-12T13:00:00.000Z,Levante,Alaves,0.3605639436056394,0.27097290270972907,0.36846315368463156,2026-12-10T22:10:06.767Z,upcoming,,,,
 cagliari-vs-venezia-1550228,Serie A,2026-12-12T14:00:00.000Z,Cagliari,Venezia,0.3874,0.2755,0.3371,2026-12-10T22:10:06.767Z,upcoming,,,,
 1-fc-koln-vs-rb-leipzig-1575254,Bundesliga,2026-12-12T14:30:00.000Z,1. FC Köln,RB Leipzig,0.2608,0.2123,0.5269,2026-12-10T22:10:06.767Z,upcoming,,,,
@@ -727,3 +727,10 @@ deportivo-la-coruna-vs-athletic-bilbao-1570485,La Liga,2026-12-13T15:15:00.000Z,
 rennes-vs-monaco-1552853,Ligue 1,2026-12-13T16:15:00.000Z,Rennes,Monaco,0.4081408140814082,0.22952295229522954,0.36233623362336237,2026-12-11T22:10:06.184Z,upcoming,,,,
 coventry-city-vs-aston-villa-1557509,Premier League,2026-12-13T16:30:00.000Z,Coventry City,Aston Villa,0.2979,0.2261,0.476,2026-12-11T22:10:06.184Z,upcoming,,,,
 hoffenheim-vs-bayern-munich-1575248,Bundesliga,2026-12-13T16:30:00.000Z,Hoffenheim,Bayern Munich,0.2045204520452045,0.17251725172517252,0.622962296229623,2026-12-11T22:10:06.184Z,upcoming,,,,
+parma-vs-fiorentina-1550235,Serie A,2026-12-13T17:00:00.000Z,Parma,Fiorentina,0.21,0.2201,0.5699,2026-12-12T10:10:01.132Z,upcoming,,,,
+real-sociedad-vs-getafe-1570491,La Liga,2026-12-13T17:30:00.000Z,Real Sociedad,Getafe,0.5986,0.2229,0.1785,2026-12-12T10:10:01.132Z,upcoming,,,,
+werder-bremen-vs-bayer-leverkusen-1575255,Bundesliga,2026-12-13T18:30:00.000Z,Werder Bremen,Bayer Leverkusen,0.2979,0.2155,0.4866,2026-12-12T10:10:01.132Z,upcoming,,,,
+crystal-palace-vs-manchester-united-1557510,Premier League,2026-12-13T19:00:00.000Z,Crystal Palace,Manchester United,0.3113,0.2246,0.4641,2026-12-12T10:10:01.132Z,upcoming,,,,
+lyon-vs-marseille-1552854,Ligue 1,2026-12-13T19:45:00.000Z,Lyon,Marseille,0.4648,0.2359,0.2993,2026-12-12T10:10:01.132Z,upcoming,,,,
+napoli-vs-ac-milan-1550234,Serie A,2026-12-13T19:45:00.000Z,Napoli,AC Milan,0.4043,0.2667,0.329,2026-12-12T10:10:01.132Z,upcoming,,,,
+real-madrid-vs-osasuna-1570490,La Liga,2026-12-13T20:00:00.000Z,Real Madrid,Osasuna,0.8215,0.114,0.0645,2026-12-12T10:10:01.132Z,upcoming,,,,

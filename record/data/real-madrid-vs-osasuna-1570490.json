@@ -1,0 +1,31 @@
+{
+  "slug": "real-madrid-vs-osasuna-1570490",
+  "fixtureId": 1570490,
+  "kickoff": "2026-12-13T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 541,
+    "en": "Real Madrid"
+  },
+  "away": {
+    "id": 727,
+    "en": "Osasuna"
+  },
+  "observedAt": "2026-12-03T00:41:10.460Z",
+  "probs": {
+    "home": 0.8215,
+    "draw": 0.114,
+    "away": 0.0645
+  },
+  "goalsAvg": {
+    "home": 3.217,
+    "away": 0.875
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-12T10:10:01.132Z",
+  "updatedAt": "2026-12-12T10:10:01.132Z"
+}

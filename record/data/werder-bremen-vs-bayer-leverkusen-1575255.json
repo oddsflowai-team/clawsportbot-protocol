@@ -1,0 +1,31 @@
+{
+  "slug": "werder-bremen-vs-bayer-leverkusen-1575255",
+  "fixtureId": 1575255,
+  "kickoff": "2026-12-13T18:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 162,
+    "en": "Werder Bremen"
+  },
+  "away": {
+    "id": 168,
+    "en": "Bayer Leverkusen"
+  },
+  "observedAt": "2026-12-03T00:57:21.755Z",
+  "probs": {
+    "home": 0.2979,
+    "draw": 0.2155,
+    "away": 0.4866
+  },
+  "goalsAvg": {
+    "home": 1.658,
+    "away": 2.139
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-12T10:10:01.132Z",
+  "updatedAt": "2026-12-12T10:10:01.132Z"
+}
