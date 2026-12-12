@@ -1,0 +1,31 @@
+{
+  "slug": "juventus-vs-monza-1550231",
+  "fixtureId": 1550231,
+  "kickoff": "2026-12-14T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 496,
+    "en": "Juventus"
+  },
+  "away": {
+    "id": 1579,
+    "en": "Monza"
+  },
+  "observedAt": "2026-12-04T00:02:42.431Z",
+  "probs": {
+    "home": 0.6927,
+    "draw": 0.1765,
+    "away": 0.1308
+  },
+  "goalsAvg": {
+    "home": 2.504,
+    "away": 1.022
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-12T22:10:06.145Z",
+  "updatedAt": "2026-12-12T22:10:06.145Z"
+}
