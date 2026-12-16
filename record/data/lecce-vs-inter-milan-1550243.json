@@ -1,0 +1,31 @@
+{
+  "slug": "lecce-vs-inter-milan-1550243",
+  "fixtureId": 1550243,
+  "kickoff": "2026-12-18T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 867,
+    "en": "Lecce"
+  },
+  "away": {
+    "id": 505,
+    "en": "Inter Milan"
+  },
+  "observedAt": "2026-12-08T00:25:49.141Z",
+  "probs": {
+    "home": 0.1076,
+    "draw": 0.1619,
+    "away": 0.7305
+  },
+  "goalsAvg": {
+    "home": 0.938,
+    "away": 2.625
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-16T22:10:06.918Z",
+  "updatedAt": "2026-12-16T22:10:06.918Z"
+}

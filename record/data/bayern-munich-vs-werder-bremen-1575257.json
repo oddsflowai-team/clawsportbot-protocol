@@ -1,0 +1,31 @@
+{
+  "slug": "bayern-munich-vs-werder-bremen-1575257",
+  "fixtureId": 1575257,
+  "kickoff": "2026-12-18T19:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 157,
+    "en": "Bayern Munich"
+  },
+  "away": {
+    "id": 162,
+    "en": "Werder Bremen"
+  },
+  "observedAt": "2026-12-08T00:25:48.102Z",
+  "probs": {
+    "home": 0.7581,
+    "draw": 0.1306,
+    "away": 0.1113
+  },
+  "goalsAvg": {
+    "home": 3.373,
+    "away": 1.344
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-16T22:10:06.918Z",
+  "updatedAt": "2026-12-16T22:10:06.918Z"
+}
