@@ -1,0 +1,31 @@
+{
+  "slug": "mainz-05-vs-1-fc-koln-1575265",
+  "fixtureId": 1575265,
+  "kickoff": "2026-12-19T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 164,
+    "en": "Mainz 05"
+  },
+  "away": {
+    "id": 192,
+    "en": "1. FC Köln"
+  },
+  "observedAt": "2026-12-09T00:34:13.582Z",
+  "probs": {
+    "home": 0.5238,
+    "draw": 0.2151,
+    "away": 0.2611
+  },
+  "goalsAvg": {
+    "home": 2.158,
+    "away": 1.495
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-17T22:10:05.638Z",
+  "updatedAt": "2026-12-17T22:10:05.638Z"
+}

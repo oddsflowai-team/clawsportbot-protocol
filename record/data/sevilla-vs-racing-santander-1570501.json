@@ -1,0 +1,31 @@
+{
+  "slug": "sevilla-vs-racing-santander-1570501",
+  "fixtureId": 1570501,
+  "kickoff": "2026-12-19T13:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 536,
+    "en": "Sevilla"
+  },
+  "away": {
+    "id": 4665,
+    "en": "Racing Santander"
+  },
+  "observedAt": "2026-12-09T00:29:20.688Z",
+  "probs": {
+    "home": 0.6293629362936294,
+    "draw": 0.19011901190119013,
+    "away": 0.18051805180518052
+  },
+  "goalsAvg": {
+    "home": 2.459,
+    "away": 1.278
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-17T22:10:05.638Z",
+  "updatedAt": "2026-12-17T22:10:05.638Z"
+}

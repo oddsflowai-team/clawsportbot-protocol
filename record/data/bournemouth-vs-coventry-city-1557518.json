@@ -1,0 +1,31 @@
+{
+  "slug": "bournemouth-vs-coventry-city-1557518",
+  "fixtureId": 1557518,
+  "kickoff": "2026-12-19T15:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 35,
+    "en": "Bournemouth"
+  },
+  "away": {
+    "id": 1346,
+    "en": "Coventry City"
+  },
+  "observedAt": "2026-12-09T00:39:14.164Z",
+  "probs": {
+    "home": 0.6566,
+    "draw": 0.1834,
+    "away": 0.16
+  },
+  "goalsAvg": {
+    "home": 2.511,
+    "away": 1.194
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-17T22:10:05.638Z",
+  "updatedAt": "2026-12-17T22:10:05.638Z"
+}

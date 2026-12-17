@@ -1,0 +1,31 @@
+{
+  "slug": "bayer-leverkusen-vs-eintracht-frankfurt-1575259",
+  "fixtureId": 1575259,
+  "kickoff": "2026-12-19T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 168,
+    "en": "Bayer Leverkusen"
+  },
+  "away": {
+    "id": 169,
+    "en": "Eintracht Frankfurt"
+  },
+  "observedAt": "2026-12-09T00:31:49.670Z",
+  "probs": {
+    "home": 0.6266,
+    "draw": 0.1794,
+    "away": 0.194
+  },
+  "goalsAvg": {
+    "home": 2.698,
+    "away": 1.499
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-17T22:10:05.638Z",
+  "updatedAt": "2026-12-17T22:10:05.638Z"
+}

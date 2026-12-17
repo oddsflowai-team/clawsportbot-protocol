@@ -1,0 +1,31 @@
+{
+  "slug": "brentford-vs-newcastle-united-1557519",
+  "fixtureId": 1557519,
+  "kickoff": "2026-12-19T12:30:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 55,
+    "en": "Brentford"
+  },
+  "away": {
+    "id": 34,
+    "en": "Newcastle United"
+  },
+  "observedAt": "2026-12-09T00:24:03.868Z",
+  "probs": {
+    "home": 0.5354,
+    "draw": 0.2161,
+    "away": 0.2485
+  },
+  "goalsAvg": {
+    "home": 2.14,
+    "away": 1.422
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-17T22:10:05.638Z",
+  "updatedAt": "2026-12-17T22:10:05.638Z"
+}

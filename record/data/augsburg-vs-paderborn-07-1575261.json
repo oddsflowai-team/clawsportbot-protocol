@@ -1,0 +1,31 @@
+{
+  "slug": "augsburg-vs-paderborn-07-1575261",
+  "fixtureId": 1575261,
+  "kickoff": "2026-12-19T14:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 170,
+    "en": "Augsburg"
+  },
+  "away": {
+    "id": 185,
+    "en": "Paderborn 07"
+  },
+  "observedAt": "2026-12-09T00:34:18.395Z",
+  "probs": {
+    "home": 0.5269526952695269,
+    "draw": 0.21122112211221122,
+    "away": 0.2618261826182618
+  },
+  "goalsAvg": {
+    "home": 2.218,
+    "away": 1.54
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-17T22:10:05.638Z",
+  "updatedAt": "2026-12-17T22:10:05.638Z"
+}
