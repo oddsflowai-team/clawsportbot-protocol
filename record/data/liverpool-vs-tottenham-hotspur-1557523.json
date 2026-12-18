@@ -1,0 +1,31 @@
+{
+  "slug": "liverpool-vs-tottenham-hotspur-1557523",
+  "fixtureId": 1557523,
+  "kickoff": "2026-12-19T17:30:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 40,
+    "en": "Liverpool"
+  },
+  "away": {
+    "id": 47,
+    "en": "Tottenham Hotspur"
+  },
+  "observedAt": "2026-12-09T00:55:20.424Z",
+  "probs": {
+    "home": 0.5331,
+    "draw": 0.2167,
+    "away": 0.2502
+  },
+  "goalsAvg": {
+    "home": 2.132,
+    "away": 1.425
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T10:10:05.898Z",
+  "updatedAt": "2026-12-18T10:10:05.898Z"
+}

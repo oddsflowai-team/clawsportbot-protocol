@@ -1,0 +1,31 @@
+{
+  "slug": "as-roma-vs-juventus-1550238",
+  "fixtureId": 1550238,
+  "kickoff": "2026-12-19T19:45:00.000Z",
+  "league": {
+    "id": 135,
+    "en": "Serie A"
+  },
+  "home": {
+    "id": 497,
+    "en": "AS Roma"
+  },
+  "away": {
+    "id": 496,
+    "en": "Juventus"
+  },
+  "observedAt": "2026-12-09T01:05:15.634Z",
+  "probs": {
+    "home": 0.4987,
+    "draw": 0.2365,
+    "away": 0.2648
+  },
+  "goalsAvg": {
+    "home": 1.862,
+    "away": 1.31
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T10:10:05.898Z",
+  "updatedAt": "2026-12-18T10:10:05.898Z"
+}

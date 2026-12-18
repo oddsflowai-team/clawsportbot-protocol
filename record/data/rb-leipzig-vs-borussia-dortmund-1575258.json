@@ -1,0 +1,31 @@
+{
+  "slug": "rb-leipzig-vs-borussia-dortmund-1575258",
+  "fixtureId": 1575258,
+  "kickoff": "2026-12-19T17:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 173,
+    "en": "RB Leipzig"
+  },
+  "away": {
+    "id": 165,
+    "en": "Borussia Dortmund"
+  },
+  "observedAt": "2026-12-09T00:57:55.755Z",
+  "probs": {
+    "home": 0.4399,
+    "draw": 0.2261,
+    "away": 0.334
+  },
+  "goalsAvg": {
+    "home": 1.935,
+    "away": 1.673
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T10:10:05.898Z",
+  "updatedAt": "2026-12-18T10:10:05.898Z"
+}

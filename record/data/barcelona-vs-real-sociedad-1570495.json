@@ -1,0 +1,31 @@
+{
+  "slug": "barcelona-vs-real-sociedad-1570495",
+  "fixtureId": 1570495,
+  "kickoff": "2026-12-19T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 529,
+    "en": "Barcelona"
+  },
+  "away": {
+    "id": 548,
+    "en": "Real Sociedad"
+  },
+  "observedAt": "2026-12-09T01:06:50.367Z",
+  "probs": {
+    "home": 0.856,
+    "draw": 0.0903,
+    "away": 0.0537
+  },
+  "goalsAvg": {
+    "home": 3.755,
+    "away": 0.991
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T10:10:05.898Z",
+  "updatedAt": "2026-12-18T10:10:05.898Z"
+}
