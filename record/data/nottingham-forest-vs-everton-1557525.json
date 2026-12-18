@@ -1,0 +1,31 @@
+{
+  "slug": "nottingham-forest-vs-everton-1557525",
+  "fixtureId": 1557525,
+  "kickoff": "2026-12-20T14:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 65,
+    "en": "Nottingham Forest"
+  },
+  "away": {
+    "id": 45,
+    "en": "Everton"
+  },
+  "observedAt": "2026-12-10T00:26:46.736Z",
+  "probs": {
+    "home": 0.4704,
+    "draw": 0.2579,
+    "away": 0.2717
+  },
+  "goalsAvg": {
+    "home": 1.617,
+    "away": 1.176
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T22:10:06.550Z",
+  "updatedAt": "2026-12-18T22:10:06.550Z"
+}

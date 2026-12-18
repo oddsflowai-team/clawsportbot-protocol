@@ -1,0 +1,31 @@
+{
+  "slug": "brighton-vs-ipswich-town-1557520",
+  "fixtureId": 1557520,
+  "kickoff": "2026-12-20T14:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 51,
+    "en": "Brighton"
+  },
+  "away": {
+    "id": 57,
+    "en": "Ipswich Town"
+  },
+  "observedAt": "2026-12-10T00:25:32.650Z",
+  "probs": {
+    "home": 0.6842684268426843,
+    "draw": 0.17431743174317432,
+    "away": 0.1414141414141414
+  },
+  "goalsAvg": {
+    "home": 2.593,
+    "away": 1.131
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T22:10:06.550Z",
+  "updatedAt": "2026-12-18T22:10:06.550Z"
+}

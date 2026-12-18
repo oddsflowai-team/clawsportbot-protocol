@@ -1,0 +1,31 @@
+{
+  "slug": "union-berlin-vs-hoffenheim-1575262",
+  "fixtureId": 1575262,
+  "kickoff": "2026-12-20T16:30:00.000Z",
+  "league": {
+    "id": 78,
+    "en": "Bundesliga"
+  },
+  "home": {
+    "id": 182,
+    "en": "Union Berlin"
+  },
+  "away": {
+    "id": 167,
+    "en": "Hoffenheim"
+  },
+  "observedAt": "2026-12-10T00:38:12.230Z",
+  "probs": {
+    "home": 0.2804,
+    "draw": 0.2196,
+    "away": 0.5
+  },
+  "goalsAvg": {
+    "home": 1.536,
+    "away": 2.085
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T22:10:06.550Z",
+  "updatedAt": "2026-12-18T22:10:06.550Z"
+}

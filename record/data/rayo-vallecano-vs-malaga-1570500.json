@@ -1,0 +1,31 @@
+{
+  "slug": "rayo-vallecano-vs-malaga-1570500",
+  "fixtureId": 1570500,
+  "kickoff": "2026-12-20T13:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 728,
+    "en": "Rayo Vallecano"
+  },
+  "away": {
+    "id": 535,
+    "en": "Malaga"
+  },
+  "observedAt": "2026-12-10T00:16:12.113Z",
+  "probs": {
+    "home": 0.5843,
+    "draw": 0.2181,
+    "away": 0.1976
+  },
+  "goalsAvg": {
+    "home": 2.073,
+    "away": 1.137
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-18T22:10:06.550Z",
+  "updatedAt": "2026-12-18T22:10:06.550Z"
+}
