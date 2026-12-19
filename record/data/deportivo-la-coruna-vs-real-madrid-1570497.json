@@ -1,0 +1,31 @@
+{
+  "slug": "deportivo-la-coruna-vs-real-madrid-1570497",
+  "fixtureId": 1570497,
+  "kickoff": "2026-12-20T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 544,
+    "en": "Deportivo La Coruna"
+  },
+  "away": {
+    "id": 541,
+    "en": "Real Madrid"
+  },
+  "observedAt": "2026-12-10T00:50:36.409Z",
+  "probs": {
+    "home": 0.1135,
+    "draw": 0.1622,
+    "away": 0.7243
+  },
+  "goalsAvg": {
+    "home": 0.993,
+    "away": 2.66
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-19T10:10:04.937Z",
+  "updatedAt": "2026-12-19T10:10:04.937Z"
+}

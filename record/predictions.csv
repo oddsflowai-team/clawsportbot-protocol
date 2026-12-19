@@ -739,8 +739,8 @@ juventus-vs-monza-1550231,Serie A,2026-12-14T19:45:00.000Z,Juventus,Monza,0.6927
 espanyol-vs-celta-vigo-1570487,La Liga,2026-12-14T20:00:00.000Z,Espanyol,Celta Vigo,0.36953695369536954,0.2687268726872687,0.36173617361736177,2026-12-12T22:10:06.145Z,settled,1,1,miss,2026-12-16T22:10:06.918Z
 hull-city-vs-tottenham-hotspur-1557512,Premier League,2026-12-14T20:00:00.000Z,Hull City,Tottenham Hotspur,0.2199,0.2247,0.5554,2026-12-12T22:10:06.145Z,settled,2,0,miss,2026-12-16T22:10:06.918Z
 frosinone-vs-lazio-1550241,Serie A,2026-12-18T17:30:00.000Z,Frosinone,Lazio,0.3609,0.2251,0.414,2026-12-16T22:10:06.918Z,settled,2,6,hit,2026-12-18T22:10:06.550Z
-bayern-munich-vs-werder-bremen-1575257,Bundesliga,2026-12-18T19:30:00.000Z,Bayern Munich,Werder Bremen,0.7581,0.1306,0.1113,2026-12-16T22:10:06.918Z,upcoming,,,,
-lecce-vs-inter-milan-1550243,Serie A,2026-12-18T19:45:00.000Z,Lecce,Inter Milan,0.1076,0.1619,0.7305,2026-12-16T22:10:06.918Z,upcoming,,,,
+bayern-munich-vs-werder-bremen-1575257,Bundesliga,2026-12-18T19:30:00.000Z,Bayern Munich,Werder Bremen,0.7581,0.1306,0.1113,2026-12-16T22:10:06.918Z,settled,2,0,hit,2026-12-19T10:10:04.937Z
+lecce-vs-inter-milan-1550243,Serie A,2026-12-18T19:45:00.000Z,Lecce,Inter Milan,0.1076,0.1619,0.7305,2026-12-16T22:10:06.918Z,settled,1,5,hit,2026-12-19T10:10:04.937Z
 brentford-vs-newcastle-united-1557519,Premier League,2026-12-19T12:30:00.000Z,Brentford,Newcastle United,0.5354,0.2161,0.2485,2026-12-17T22:10:05.638Z,upcoming,,,,
 sevilla-vs-racing-santander-1570501,La Liga,2026-12-19T13:00:00.000Z,Sevilla,Racing Santander,0.6293629362936294,0.19011901190119013,0.18051805180518052,2026-12-17T22:10:05.638Z,upcoming,,,,
 sassuolo-vs-parma-1550244,Serie A,2026-12-19T14:00:00.000Z,Sassuolo,Parma,0.5375,0.2308,0.2317,2026-12-17T22:10:05.638Z,upcoming,,,,
@@ -770,3 +770,8 @@ celta-vigo-vs-atletico-madrid-1570496,La Liga,2026-12-20T15:15:00.000Z,Celta Vig
 arsenal-vs-manchester-united-1557517,Premier League,2026-12-20T16:30:00.000Z,Arsenal,Manchester United,0.6476,0.1865,0.1659,2026-12-18T22:10:06.550Z,upcoming,,,,
 union-berlin-vs-hoffenheim-1575262,Bundesliga,2026-12-20T16:30:00.000Z,Union Berlin,Hoffenheim,0.2804,0.2196,0.5,2026-12-18T22:10:06.550Z,upcoming,,,,
 genoa-vs-udinese-1550242,Serie A,2026-12-20T17:00:00.000Z,Genoa,Udinese,0.4373,0.2741,0.2886,2026-12-18T22:10:06.550Z,upcoming,,,,
+alaves-vs-elche-1570493,La Liga,2026-12-20T17:30:00.000Z,Alaves,Elche,0.5405540554055406,0.24892489248924893,0.21052105210521052,2026-12-19T10:10:04.937Z,upcoming,,,,
+getafe-vs-levante-1570498,La Liga,2026-12-20T17:30:00.000Z,Getafe,Levante,0.4085,0.2686,0.3229,2026-12-19T10:10:04.937Z,upcoming,,,,
+schalke-04-vs-borussia-monchengladbach-1575263,Bundesliga,2026-12-20T18:30:00.000Z,Schalke 04,Borussia Mönchengladbach,0.41425857414258577,0.2283771622837716,0.35736426357364265,2026-12-19T10:10:04.937Z,upcoming,,,,
+atalanta-vs-napoli-1550239,Serie A,2026-12-20T19:45:00.000Z,Atalanta,Napoli,0.3257,0.226,0.4483,2026-12-19T10:10:04.937Z,upcoming,,,,
+deportivo-la-coruna-vs-real-madrid-1570497,La Liga,2026-12-20T20:00:00.000Z,Deportivo La Coruna,Real Madrid,0.1135,0.1622,0.7243,2026-12-19T10:10:04.937Z,upcoming,,,,

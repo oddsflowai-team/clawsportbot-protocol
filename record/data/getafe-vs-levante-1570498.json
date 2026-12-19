@@ -1,0 +1,31 @@
+{
+  "slug": "getafe-vs-levante-1570498",
+  "fixtureId": 1570498,
+  "kickoff": "2026-12-20T17:30:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 546,
+    "en": "Getafe"
+  },
+  "away": {
+    "id": 539,
+    "en": "Levante"
+  },
+  "observedAt": "2026-12-10T00:41:51.905Z",
+  "probs": {
+    "home": 0.4085,
+    "draw": 0.2686,
+    "away": 0.3229
+  },
+  "goalsAvg": {
+    "home": 1.447,
+    "away": 1.261
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-19T10:10:04.937Z",
+  "updatedAt": "2026-12-19T10:10:04.937Z"
+}
