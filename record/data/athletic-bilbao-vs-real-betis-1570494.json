@@ -1,0 +1,31 @@
+{
+  "slug": "athletic-bilbao-vs-real-betis-1570494",
+  "fixtureId": 1570494,
+  "kickoff": "2026-12-21T20:00:00.000Z",
+  "league": {
+    "id": 140,
+    "en": "La Liga"
+  },
+  "home": {
+    "id": 531,
+    "en": "Athletic Bilbao"
+  },
+  "away": {
+    "id": 543,
+    "en": "Real Betis"
+  },
+  "observedAt": "2026-12-11T00:30:10.067Z",
+  "probs": {
+    "home": 0.47185281471852814,
+    "draw": 0.23857614238576144,
+    "away": 0.28957104289571045
+  },
+  "goalsAvg": {
+    "home": 1.82,
+    "away": 1.39
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-19T22:10:06.586Z",
+  "updatedAt": "2026-12-19T22:10:06.586Z"
+}

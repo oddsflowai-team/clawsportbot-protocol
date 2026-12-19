@@ -1,0 +1,31 @@
+{
+  "slug": "chelsea-vs-aston-villa-1557521",
+  "fixtureId": 1557521,
+  "kickoff": "2026-12-21T20:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 49,
+    "en": "Chelsea"
+  },
+  "away": {
+    "id": 66,
+    "en": "Aston Villa"
+  },
+  "observedAt": "2026-12-11T00:32:46.514Z",
+  "probs": {
+    "home": 0.4878,
+    "draw": 0.2177,
+    "away": 0.2945
+  },
+  "goalsAvg": {
+    "home": 2.107,
+    "away": 1.618
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-19T22:10:06.586Z",
+  "updatedAt": "2026-12-19T22:10:06.586Z"
+}
