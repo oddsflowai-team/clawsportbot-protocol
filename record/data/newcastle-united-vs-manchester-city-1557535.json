@@ -1,0 +1,31 @@
+{
+  "slug": "newcastle-united-vs-manchester-city-1557535",
+  "fixtureId": 1557535,
+  "kickoff": "2026-12-26T20:00:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 34,
+    "en": "Newcastle United"
+  },
+  "away": {
+    "id": 50,
+    "en": "Manchester City"
+  },
+  "observedAt": "2026-12-16T00:51:31.629Z",
+  "probs": {
+    "home": 0.26507349265073493,
+    "draw": 0.2106789321067893,
+    "away": 0.5242475752424758
+  },
+  "goalsAvg": {
+    "home": 1.562,
+    "away": 2.227
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-24T22:10:06.295Z",
+  "updatedAt": "2026-12-24T22:10:06.295Z"
+}

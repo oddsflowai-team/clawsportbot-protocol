@@ -1,0 +1,31 @@
+{
+  "slug": "hull-city-vs-liverpool-1557532",
+  "fixtureId": 1557532,
+  "kickoff": "2026-12-26T17:30:00.000Z",
+  "league": {
+    "id": 39,
+    "en": "Premier League"
+  },
+  "home": {
+    "id": 64,
+    "en": "Hull City"
+  },
+  "away": {
+    "id": 40,
+    "en": "Liverpool"
+  },
+  "observedAt": "2026-12-16T00:49:28.732Z",
+  "probs": {
+    "home": 0.2101789821017898,
+    "draw": 0.20617938206179381,
+    "away": 0.5836416358364164
+  },
+  "goalsAvg": {
+    "home": 1.311,
+    "away": 2.259
+  },
+  "status": "upcoming",
+  "type": "match",
+  "generatedAt": "2026-12-24T22:10:06.295Z",
+  "updatedAt": "2026-12-24T22:10:06.295Z"
+}
